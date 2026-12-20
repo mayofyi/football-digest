@@ -1,114 +1,114 @@
 {
-  "generated_date": "2026-12-19",
-  "week_ending": "December 19, 2026",
+  "generated_date": "2026-12-20",
+  "week_ending": "December 20, 2026",
   "divisions": {
     "premier_league": {
       "name": "Premier League",
       "articles": [
         {
-          "title": "Door 'even more closed' on Endrick exit - Mourinho",
-          "link": "https://www.bbc.co.uk/sport/football/articles/c9vg2g8ejk0no?at_medium=RSS&at_campaign=rss",
+          "title": "Why Real Madrid are thriving in Europe but stumbling in La Liga",
+          "link": "https://www.bbc.co.uk/sport/football/articles/crq5v57611yzo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-20",
+          "summary": "Real Madrid have enjoyed a perfect Champions League run this season, but are misfiring in La Liga. BBC Sport looks at why they appear like two different sides.",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5a92/live/2961ca70-fbf5-11f1-ab31-c5e803a2e951.jpg"
+        },
+        {
+          "title": "'He's forcing it' - What went wrong with Donnarumma blunder?",
+          "link": "https://www.bbc.co.uk/sport/football/videos/cq3dgd7x4epno?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-20",
+          "summary": "Match of the Day pundits Dion Dublin and Joe Hart look at what led to the Manchester City goalkeeper Gianluigi Donnarumma gifting Hull City a goal in his side's 2-1 win in the Premier League.",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2f8b/live/8fed6fc0-fc03-11f1-857b-116d6e26972c.jpg"
+        },
+        {
+          "title": "Could Valdimarsson have saved Barnes' free-kick?",
+          "link": "https://www.bbc.co.uk/sport/football/videos/crwy4yzp51l7o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-20",
+          "summary": "Match of the Day pundit Joe Hart explains why Hakon Valdimarsson struggled to save Harvey Barnes' freekick, having just come on after Caoimhin Kelleher's sending off in Brentford's defeat to Newcastle...",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/44b3/live/75314cf0-fc04-11f1-b462-6bbda1ac84cb.jpg"
+        },
+        {
+          "title": "'He loved Wales' - Logan recalls Yorath's Welsh pride",
+          "link": "https://www.bbc.co.uk/sport/football/articles/cqj335mn6mp6o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-20",
+          "summary": "Presenter Gabby Logan recalls the immense pride her late father, football legend Terry Yorath, had for his country.",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/752f/live/1f051700-fc70-11f1-857b-116d6e26972c.jpg"
+        },
+        {
+          "title": "England claim thumping first Test win over South Africa",
+          "link": "https://www.skysports.com/cricket/news/12040/13626009/england-beat-south-africa-by-218-runs-in-first-test-in-johannesburg-to-take-1-0-lead-in-three-match-series",
+          "published": "2026-12-20",
+          "summary": "England wrapped up an emphatic 218-run victory over South Africa in Johannesburg to take a 1-0 lead in the three-match series.",
+          "image": "https://e0.365dm.com/26/12/1920x1080/skysports-gus-atkinson-england_7438213.jpg?20261220131856"
+        },
+        {
+          "title": "Arsenal gifted two own goals in comfortable victory",
+          "link": "https://www.skysports.com/watch/video/13626077/charlton-0-3-arsenal-wsl-highlights",
+          "published": "2026-12-20",
+          "summary": "Highlights of Charlton against Arsenal in the Women's Super League.",
+          "image": "https://e2.365dm.com/26/12/1920x1080/skysports-football-wsl_7438276.jpg?20261220141201"
+        },
+        {
+          "title": "Man City put five past Everton in dominant display",
+          "link": "https://www.skysports.com/watch/video/13626082/manchester-city-5-1-everton-womens-super-league-highlights",
+          "published": "2026-12-20",
+          "summary": "Highlights of the Women's Super League match between Manchester City and Everton.",
+          "image": "https://e0.365dm.com/26/12/1920x1080/skysports-football-wsl_7438285.jpg?20261220141655"
+        },
+        {
+          "title": "Fowler fires in Man City's fourth!",
+          "link": "https://www.skysports.com/watch/video/13626071/mary-fowler-fires-in-manchester-citys-fourth",
+          "published": "2026-12-20",
+          "summary": "Mary Fowler finds the bottom corner to give Manchester City a 4-1 lead over Everton in their Women's Super League clash.",
+          "image": "https://e1.365dm.com/26/12/1920x1080/skysports-football-wsl_7438257.jpg?20261220135604"
+        },
+        {
+          "title": "Duran stars as Celtic cruise to win at Aberdeen",
+          "link": "https://www.skysports.com/football/aberdeen-vs-celtic/report/558441",
+          "published": "2026-12-20",
+          "summary": "In-form Camilo Duran struck again as Celtic won 3-0 at Aberdeen to keep the pressure on Rangers in the race for the Scottish Premiership title.",
+          "image": "https://e1.365dm.com/26/12/1920x1080/skysports-celtic-aberdeen-camilo_7438159.jpg?20261220123829"
+        },
+        {
+          "title": "McCowan adds third for Celtic after Armstrong error",
+          "link": "https://www.skysports.com/watch/video/13626067/luke-mccowan-adds-third-for-celtic-after-stuart-armstrong-error",
+          "published": "2026-12-20",
+          "summary": "Luke McCowan fired in Celtic's third goal against Aberdeen at Pittodrie in the Scottish Premiership after Stuart Armstrong error.",
+          "image": "https://e0.365dm.com/26/12/1920x1080/skysports-luke-mccowan-mccowan-goal_7438252.jpg?20261220134735"
+        },
+        {
+          "title": "'Didn't need to do that!' - Charlton concede calamitous OG",
+          "link": "https://www.skysports.com/watch/video/13626060/charlton-vs-arsenal-a-wonderful-finish-in-the-wrong-net-ashleigh-neville-scores-charltons-second-own-goal-against-arsenal",
+          "published": "2026-12-20",
+          "summary": "Charlton score an own goal against Arsenal in their WSL match, this time by Ashleigh Neville.",
+          "image": "https://e1.365dm.com/26/12/1920x1080/skysports-football-wsl_7438235.jpg?20261220133726"
+        },
+        {
+          "title": "Van den Berg doubles Celtic's lead with powerful strike!",
+          "link": "https://www.skysports.com/watch/video/13626045/joel-van-den-berg-doubles-celtic-lead-with-powerful-strike",
+          "published": "2026-12-20",
+          "summary": "Joel van den Berg doubled Celtic's lead with a powerful strike against Aberdeen at Pittodrie in the Scottish Premiership.",
+          "image": "https://e2.365dm.com/26/12/1920x1080/skysports-van-den-berg-jvdb-goal-celtic_7438189.jpg?20261220125338"
+        },
+        {
+          "title": "Pochettino was once his 'protection', now Arteta is the benchmark",
+          "link": "https://www.bbc.co.uk/sport/football/articles/cr15e59v5ggdo?at_medium=RSS&at_campaign=rss",
           "published": "2026-12-19",
-          "summary": "Real Madrid manager Jose Mourinho says Endrick's chances of leaving the club have only got worse after the striker's public request to depart.",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7f69/live/1e3fde30-fb9f-11f1-884f-fddda5f6509e.jpg"
+          "summary": "Mikel Arteta has overseen a big transformation at Arsenal since taking charge in his first managerial role seven years ago, but what lies ahead for the Spaniard?",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5cb2/live/8e1253c0-fb2a-11f1-8cff-032d5705a4e0.jpg"
         },
         {
-          "title": "Do Celtic face goalkeeping conundrum for critical spell?",
-          "link": "https://www.bbc.co.uk/sport/football/articles/cm2d96wnp87zo?at_medium=RSS&at_campaign=rss",
+          "title": "Gakpo nets twice as Liverpool beat Spurs to keep pressure on top two",
+          "link": "https://www.bbc.co.uk/sport/football/videos/cx8dvllr906vo?at_medium=RSS&at_campaign=rss",
           "published": "2026-12-19",
-          "summary": "With a potentially season-defining period approaching, BBC Scotland examines the uncertainty surrounding Celtic's goalkeeping situation.",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7cec/live/e1c66f00-f964-11f1-86f1-6bc2a33d8627.jpg"
+          "summary": "Cody Gakpo's double gives Liverpool a 2-1 win over Tottenham in a tightly contested fixture, to move third in the Premier League.",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2ca6/live/64d88f80-fbe6-11f1-b462-6bbda1ac84cb.jpg"
         },
         {
-          "title": "The people in football with a mission to save lives",
-          "link": "https://www.bbc.co.uk/sport/football/articles/cmwy8qeqpyjdo?at_medium=RSS&at_campaign=rss",
+          "title": "Haaland scores twice as Man City beat Hull to keep pressure on Arsenal",
+          "link": "https://www.bbc.co.uk/sport/football/videos/ck868ee7wx5no?at_medium=RSS&at_campaign=rss",
           "published": "2026-12-19",
-          "summary": "This season all 20 teams are taking part in the Premier League's Together Against Suicide campaign.",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c321/live/735f3070-f8a0-11f1-bf9a-b5a2f62eb40e.png"
-        },
-        {
-          "title": "Rangers 'deeply concerned' over Rommens penalty denial",
-          "link": "https://www.bbc.co.uk/sport/football/articles/c6y808vm2r2zo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-19",
-          "summary": "Rangers say they are \"deeply concerned\" with the process that led to no penalty being awarded for a challenge on Tuur Rommens in Sunday's Premier Sports Cup final victory over Hibernian.",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cfdd/live/c1589430-fb96-11f1-836f-cf986ff6076d.jpg"
-        },
-        {
-          "title": "Football Daily",
-          "link": "https://www.bbc.co.uk/sounds/play/p0ptztml?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-19",
-          "summary": "Does the Bournemouth squad believe that they can win the Europa League?",
-          "image": "https://ichef.bbci.co.uk/images/ic/240x135/p0ptztny.jpg"
-        },
-        {
-          "title": "'There is a tug!' - Why Brentford opener vs Newcastle was allowed to stand",
-          "link": "https://www.skysports.com/watch/video/13625591/brentford-vs-newcastle-why-dango-outtara-goal-was-allowed-to-stand-after-var-check",
-          "published": "2026-12-19",
-          "summary": "The Soccer Saturday panel discuss Brentford's opening goal against Newcastle, with former Premier League referee Mike Dean explaining why the goal was allowed to stand.",
-          "image": "https://e1.365dm.com/26/12/1920x1080/skysports-brentford-newcastle_7437188.jpg?20261219124901"
-        },
-        {
-          "title": "Mavropanos scores again as West Ham win at Birmingham",
-          "link": "https://www.skysports.com/football/birmingham-city-vs-west-ham-united/report/560750",
-          "published": "2026-12-19",
-          "summary": "West Ham put their recent away-day blues behind them to beat Birmingham 2-0 in the Championship at St Andrew's.",
-          "image": "https://e1.365dm.com/26/12/1920x1080/skysports-konstantinos-mavropanos_7437250.jpg?20261219132849"
-        },
-        {
-          "title": "Transfer Centre LIVE! De Zerbi says Richarlison 'decides everything'",
-          "link": "https://www.skysports.com/football/live-blog/12040/12476234/transfer-centre-live-football-transfer-news-updates-and-rumours",
-          "published": "2026-12-19",
-          "summary": "",
-          "image": "https://e1.365dm.com/26/08/1920x1080/skysports-richarlison-spurs_7311774.jpg?20260801123906"
-        },
-        {
-          "title": "'Irritated and angry' -  Frank's notes reveal player welfare worries",
-          "link": "https://www.bbc.co.uk/sport/football/videos/cmlydy6k1512o?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-18",
-          "summary": "Crystal Palace manager Thomas Frank says he got \"irritated and angry\" when seeing his side's fixture schedule after they reached the semi-finals of the EFL Cup, bringing notes to highlight the issue o...",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/56b5/live/9b11be90-fafc-11f1-83aa-1be806eb3ef7.jpg"
-        },
-        {
-          "title": "Frank 'irritated and angry' as Palace face 14 matches in 45 days",
-          "link": "https://www.bbc.co.uk/sport/football/articles/cjkgkgwvv9yko?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-18",
-          "summary": "Thomas Frank says he is \"irritated and angry\" about Crystal Palace's upcoming schedule as the manager arrives at Friday's news conference armed with sheets of A4 paper to highlight player welfare issu...",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4d06/live/d41f0310-fb00-11f1-83aa-1be806eb3ef7.jpg"
-        },
-        {
-          "title": "Why the Scottish Premiership is Europe's most entertaining league",
-          "link": "https://www.bbc.co.uk/sport/football/articles/crvg26n3p871o?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-18",
-          "summary": "BBC Scotland crunches the numbers and looks across the Scottish Premiership to underline just how wild things have been so far this campaign.",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8038/live/733ae7c0-f86d-11f1-8195-9b194497d3ab.png"
-        },
-        {
-          "title": "Nyoni - the teenage midfielder who saved Liverpool a fortune",
-          "link": "https://www.bbc.co.uk/sport/football/articles/cm70221j90ypo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-18",
-          "summary": "Liverpool's teenage midfielder Trey Nyoni discusses how he has exceeded his own expectations this season, scoring the \"perfect goal\" and working under Andoni Iraola.",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7adc/live/c7ff8190-fa29-11f1-89f2-4ff09550d950.jpg"
-        },
-        {
-          "title": "Why this is shaping up to be Premiership season like no other",
-          "link": "https://www.bbc.co.uk/sport/football/articles/crvg26n3p871o?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-18",
-          "summary": "BBC Scotland crunches the numbers and looks across the Scottish Premiership to underline just how wild things have been so far this campaign.",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8038/live/733ae7c0-f86d-11f1-8195-9b194497d3ab.png"
-        },
-        {
-          "title": "Papers: Man Utd expected to bank seven-figure transfer fee for JJ Gabriel",
-          "link": "https://www.skysports.com/football/news/12040/13625513/man-utd-transfer-news-united-expected-to-bank-seven-figure-transfer-fee-for-jj-gabriel-from-real-madrid",
-          "published": "2026-12-18",
-          "summary": "The top stories and transfer rumours from Saturday's newspapers...",
-          "image": "https://e2.365dm.com/26/08/1920x1080/skysports-paper-talk-football_7317647.jpg?20260809160824"
-        },
-        {
-          "title": "Chelsea ease past OH Leuven to reach Champions League quarter-finals",
-          "link": "https://www.bbc.co.uk/sport/football/videos/crn800443g1yo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-17",
-          "summary": "Goals from teenagers Nelly Las and Lola Brown help Chelsea beat Belgian champions OH Leuven 4-0 to secure their place in the quarter-finals of the Women's Champions League.",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b9be/live/1df14f50-f9fa-11f1-857b-116d6e26972c.jpg"
+          "summary": "Erling Haaland scores either side of half-time to give Manchester City just their second win in the Premier League in two months, with a 2-1 victory over Hull City at the Etihad to move to within thre...",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1641/live/bb0414a0-fbe7-11f1-b462-6bbda1ac84cb.jpg"
         }
       ],
       "highlights": [
@@ -123,25 +123,18 @@
       "name": "Championship",
       "articles": [
         {
-          "title": "Dubois rematch in AJ's sights as team eyes undisputed title dream",
-          "link": "https://www.skysports.com/boxing/news/12040/13625615/anthony-joshua-has-rematch-with-daniel-dubois-in-his-sights-as-team-eyes-dream-undisputed-title-fight-to-end-career",
-          "published": "2026-12-19",
-          "summary": "Anthony Joshua could still pursue his dream of fighting for the undisputed heavyweight championship of the world.",
-          "image": "https://e1.365dm.com/26/12/1920x1080/skysports-anthony-joshua-tyson-fury_7437242.jpg?20261219132556"
+          "title": "'Disappointing and embarrassing' - what now for Bristol City?",
+          "link": "https://www.bbc.co.uk/sport/football/articles/cwzr5r0zngn6o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-20",
+          "summary": "Defeat to Cardiff City has sent managerless Bristol City into the Championship bottom three for the first time since March 2017 with uncertainty on the pitch and in the dugout plus significant disquie...",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9145/live/56922590-fbef-11f1-867a-df84f06698d8.jpg"
         },
         {
-          "title": "Middlesbrough vs Portsmouth LIVE! & Championship highlights",
-          "link": "https://www.skysports.com/football/middlesbrough-vs-portsmouth/live/560754",
-          "published": "2026-12-19",
+          "title": "World Darts Championship LIVE! Cullen vs Williams to come after Gilding wins",
+          "link": "https://www.skysports.com/darts/live-blog/12040/13625576/world-darts-championship-beau-greaves-luke-littler-and-ricky-evans-all-in-second-round-action-at-alexandra-palace",
+          "published": "2026-12-20",
           "summary": "",
-          "image": "https://e2.365dm.com/26/11/1920x1080/skysports-middlesbrough-fc_7412708.jpg?20261121175400"
-        },
-        {
-          "title": "World Darts Championship LIVE! Ratajski in action after Chisnall beats Ashton",
-          "link": "https://www.skysports.com/darts/live-blog/12040/13623768/world-darts-championship-dave-chisnall-danny-noppert-and-nathan-aspinall-all-in-first-round-action-at-alexandra-palace",
-          "published": "2026-12-19",
-          "summary": "",
-          "image": "https://e2.365dm.com/26/07/1920x1080/skysports-krzysztof-ratajski_7296182.jpg?20260712230959"
+          "image": "https://e2.365dm.com/26/12/1920x1080/skysports-joe-cullen-scott-williams_7438191.jpg?20261220125430"
         },
         {
           "title": "92 of 92: 'Shambolic' Rotherham struggling to arrest slide",
@@ -149,13 +142,6 @@
           "published": "2026-12-18",
           "summary": "BBC Sport looks at how Rotherham United have gone from the Championship to bottom of the Football League in three seasons.",
           "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f1ab/live/1c1d3a80-fa19-11f1-a380-ff5aea4ad335.jpg"
-        },
-        {
-          "title": "Van Gerwen: Winning fourth world title is 'my destiny'",
-          "link": "https://www.skysports.com/darts/news/12040/13625415/michael-van-gerwen-says-winning-fourth-world-darts-championship-is-my-destiny-after-reaching-second-round",
-          "published": "2026-12-18",
-          "summary": "Michael van Gerwen says it is \"my destiny\" to win a fourth World Darts Championship but is taking \"nothing for granted\".",
-          "image": "https://e1.365dm.com/26/12/1920x1080/skysports-darts-michael-van-gerwen_7437029.jpg?20261219133125"
         }
       ],
       "highlights": [
@@ -168,7 +154,15 @@
     },
     "league_one": {
       "name": "League One",
-      "articles": [],
+      "articles": [
+        {
+          "title": "Cleverley leaves Plymouth to take over at Rosenborg",
+          "link": "https://www.bbc.co.uk/sport/football/articles/cw8dvd0yj970o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-20",
+          "summary": "Tom Cleverley leaves his role as head coach at League One side Plymouth Argyle to take over Norwegian club Rosenborg.",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/16a2/live/60fd8af0-fbb4-11f1-9e45-9b61e08bd868.jpg"
+        }
+      ],
       "highlights": [
         {
           "title": "League One highlights this week - Week Highlights",
@@ -179,7 +173,15 @@
     },
     "league_two": {
       "name": "League Two",
-      "articles": [],
+      "articles": [
+        {
+          "title": "McClaren takes interim charge of Rotherham after Bruce sacking",
+          "link": "https://www.bbc.co.uk/sport/football/articles/cqx2vzknk8p8o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-19",
+          "summary": "League Two strugglers Rotherham United sack boss Alex Bruce after less than five months in charge and replace him with head of football Steve McClaren.",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2255/live/1f79a1a0-fbea-11f1-83aa-1be806eb3ef7.png"
+        }
+      ],
       "highlights": [
         {
           "title": "League Two highlights this week - Week Highlights",
@@ -200,10 +202,5 @@
       ]
     }
   },
-  "standout_moments": [
-    {
-      "moment": "Russo scores hat-trick as Arsenal thrash Inter",
-      "link": "https://www.bbc.co.uk/sport/articles/ck7822nvnxq8o?at_medium=RSS&at_campaign=rss"
-    }
-  ]
+  "standout_moments": []
 }
