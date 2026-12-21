@@ -1,114 +1,114 @@
 {
-  "generated_date": "2026-12-20",
-  "week_ending": "December 20, 2026",
+  "generated_date": "2026-12-21",
+  "week_ending": "December 21, 2026",
   "divisions": {
     "premier_league": {
       "name": "Premier League",
       "articles": [
         {
-          "title": "Why Real Madrid are thriving in Europe but stumbling in La Liga",
-          "link": "https://www.bbc.co.uk/sport/football/articles/crq5v57611yzo?at_medium=RSS&at_campaign=rss",
+          "title": "Striker, centre-back and left-back - rock-bottom Man Utd's January transfer plan",
+          "link": "https://www.bbc.co.uk/sport/football/articles/cmvggxz6ve3wo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-21",
+          "summary": "Manchester United need to buy their way out of trouble at the bottom of the Premier League. It might not be easy",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/999a/live/c6452d80-fd41-11f1-857b-116d6e26972c.jpg"
+        },
+        {
+          "title": "Martinez confirmed as new USA manager",
+          "link": "https://www.bbc.co.uk/sport/football/articles/cvp86877252eo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-21",
+          "summary": "Former Portugal boss Roberto Martinez confirmed as the new USA national team manager.",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9ff5/live/25a703e0-fb1a-11f1-ba4c-1bc97b323afe.jpg"
+        },
+        {
+          "title": "'I felt I was representing all girls' - life as a female Premier League official",
+          "link": "https://www.bbc.co.uk/sport/football/articles/c6kgrr711g04o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-21",
+          "summary": "Natalie Aspinall opens up about family life, the challenges she faced in football and the legacy she hopes to leave.",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ca25/live/804d6270-fa0d-11f1-9bd3-41cc38a77406.jpg"
+        },
+        {
+          "title": "Gardening, walking, choirs - Colwill enjoys 'slow' life",
+          "link": "https://www.bbc.co.uk/sport/football/articles/cv1j6jde5gk9o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-21",
+          "summary": "Rubin Colwill is different to most footballers - from his throwback playing style to his \"old people\" interests off the field.",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2773/live/310adec0-fafa-11f1-80c4-a99833a66197.jpg"
+        },
+        {
+          "title": "Football Daily",
+          "link": "https://www.bbc.co.uk/iplayer/episode/m0035lxg?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-21",
+          "summary": "But did this game show why they won\u2019t be there for long? Nedum Onuoha joins Rick & Lloyd.",
+          "image": "https://ichef.bbci.co.uk/images/ic/240x135/p0pvcf25.png"
+        },
+        {
+          "title": "'What have we got VAR for?' - Shearer and Rooney criticise Maguire penalty decision",
+          "link": "https://www.bbc.co.uk/sport/football/videos/cvgll2n49dwyo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-21",
+          "summary": "Match of the Day pundits Alan Shearer and Wayne Rooney disagree with VAR for upholding the referee's on-field decision to award a penalty for Gabriel's grab on Harry Maguire, as the Manchester United ...",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/85b0/live/fbb73200-fcc5-11f1-83aa-1be806eb3ef7.jpg"
+        },
+        {
+          "title": "Price withdraws from 2027 Premier League Darts",
+          "link": "https://www.skysports.com/darts/news/12040/13626556/gerwyn-price-withdraws-from-2027-premier-league-darts",
+          "published": "2026-12-21",
+          "summary": "Gerwyn Price has withdrawn from the 2027 Premier League Darts.",
+          "image": "https://e0.365dm.com/26/12/1920x1080/skysports-darts-gerwyn-price_7436197.jpg?20261217224540"
+        },
+        {
+          "title": "Indian football chief 'fully supports' British players wanting call-up",
+          "link": "https://www.skysports.com/football/news/12040/13626477/devs-digest-indian-football-chief-praful-patel-fully-supports-british-players-wanting-to-play-for-india",
+          "published": "2026-12-21",
+          "summary": "All India Football Federation (AIFF) president Praful Patel \"fully supports\" the five British Indians playing in England who have written to authorities declaring their interest in representing the na...",
+          "image": "https://e2.365dm.com/26/12/1920x1080/skysports-dev-digest-praful-patel_7439259.jpg?20261221125854"
+        },
+        {
+          "title": "Mayer explains Cameron feud: 'I was surprised at how angry she got'",
+          "link": "https://www.skysports.com/boxing/news/12040/13626576/mikaela-mayer-explains-how-chantelle-cameron-feud-ignited-before-and-after-fight-i-was-surprised-at-how-angry-she-got",
+          "published": "2026-12-21",
+          "summary": "Mikaela Mayer rematches Chantelle Cameron on Christmas Eve in Dubai after losing their unified super-welterweight world title fight earlier this year.",
+          "image": "https://e2.365dm.com/26/08/1920x1080/skysports-mikaela-mayer-chantelle-cameron_7333707.jpg?20260828155740"
+        },
+        {
+          "title": "Stokes named Kolkata Knight Riders captain for 2027 IPL season",
+          "link": "https://www.skysports.com/cricket/news/12040/13626547/ben-stokes-named-captain-of-kolkata-knight-riders-for-2027-season-following-bidding-war-at-ipl-auction",
+          "published": "2026-12-21",
+          "summary": "Ben Stokes has been named captain of the Kolkata Knight Riders for the 2027 Indian Premier League (IPL) season.",
+          "image": "https://e2.365dm.com/26/12/1920x1080/skysports-ben-stokes-bbl-adelaide_7434291.jpg?20261216075720"
+        },
+        {
+          "title": "Man Utd's most significant transfer window ever - but can they spend?",
+          "link": "https://www.skysports.com/football/news/12040/13626463/man-utd-transfers",
+          "published": "2026-12-21",
+          "summary": "Man Utd have their most significant transfer window ever ahead in January - and they need to make the very best of the market to help avoid relegation.",
+          "image": "https://e1.365dm.com/26/12/1920x1080/skysports-premier-league-manchester-united_7423526.jpg?20261203161937"
+        },
+        {
+          "title": "Why 'good guy' Cushing is the perfect tactical fit for Arsenal",
+          "link": "https://www.skysports.com/football/news/12040/13626422/why-nick-cushing-will-suit-arsenals-style-of-play-as-they-seek-to-turn-failing-womens-super-league-season-around",
+          "published": "2026-12-21",
+          "summary": "<em>Sky Sports columnist Laura Hunter analyses the big talking points from the sixth round of Women's Super League matches, bringing you closer to the key stories at the heart of the women's game.</em...",
+          "image": "https://e2.365dm.com/26/12/1920x1080/skysports-arsenal-women-wsl_7439219.jpg?20261221114919"
+        },
+        {
+          "title": "Ipswich sack manager O'Neil after just six months",
+          "link": "https://www.bbc.co.uk/sport/football/articles/cx8dvz2yeprdo?at_medium=RSS&at_campaign=rss",
           "published": "2026-12-20",
-          "summary": "Real Madrid have enjoyed a perfect Champions League run this season, but are misfiring in La Liga. BBC Sport looks at why they appear like two different sides.",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5a92/live/2961ca70-fbf5-11f1-ab31-c5e803a2e951.jpg"
+          "summary": "Ipswich Town sack head coach Gary O'Neil after just six months in charge with the club sitting second bottom in the Premier League.",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2927/live/85424d60-fcae-11f1-83aa-1be806eb3ef7.jpg"
         },
         {
-          "title": "'He's forcing it' - What went wrong with Donnarumma blunder?",
-          "link": "https://www.bbc.co.uk/sport/football/videos/cq3dgd7x4epno?at_medium=RSS&at_campaign=rss",
+          "title": "Arsenal edge five-goal contest to leave Man Utd bottom at Christmas",
+          "link": "https://www.bbc.co.uk/sport/football/videos/cxr5g11e830do?at_medium=RSS&at_campaign=rss",
           "published": "2026-12-20",
-          "summary": "Match of the Day pundits Dion Dublin and Joe Hart look at what led to the Manchester City goalkeeper Gianluigi Donnarumma gifting Hull City a goal in his side's 2-1 win in the Premier League.",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2f8b/live/8fed6fc0-fc03-11f1-857b-116d6e26972c.jpg"
+          "summary": "Reigning champions Arsenal hold on for a 3-2 win over Manchester United to restore their six-point lead at the top of the Premier League and leave Mauricio Pochettino's side bottom at Christmas.",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/edb4/live/794d3630-fca6-11f1-b462-6bbda1ac84cb.jpg"
         },
         {
-          "title": "Could Valdimarsson have saved Barnes' free-kick?",
-          "link": "https://www.bbc.co.uk/sport/football/videos/crwy4yzp51l7o?at_medium=RSS&at_campaign=rss",
+          "title": "Palace squander two-goal lead as Sunderland leave it late to earn point",
+          "link": "https://www.bbc.co.uk/sport/football/videos/cr4gn88p23xno?at_medium=RSS&at_campaign=rss",
           "published": "2026-12-20",
-          "summary": "Match of the Day pundit Joe Hart explains why Hakon Valdimarsson struggled to save Harvey Barnes' freekick, having just come on after Caoimhin Kelleher's sending off in Brentford's defeat to Newcastle...",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/44b3/live/75314cf0-fc04-11f1-b462-6bbda1ac84cb.jpg"
-        },
-        {
-          "title": "'He loved Wales' - Logan recalls Yorath's Welsh pride",
-          "link": "https://www.bbc.co.uk/sport/football/articles/cqj335mn6mp6o?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-20",
-          "summary": "Presenter Gabby Logan recalls the immense pride her late father, football legend Terry Yorath, had for his country.",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/752f/live/1f051700-fc70-11f1-857b-116d6e26972c.jpg"
-        },
-        {
-          "title": "England claim thumping first Test win over South Africa",
-          "link": "https://www.skysports.com/cricket/news/12040/13626009/england-beat-south-africa-by-218-runs-in-first-test-in-johannesburg-to-take-1-0-lead-in-three-match-series",
-          "published": "2026-12-20",
-          "summary": "England wrapped up an emphatic 218-run victory over South Africa in Johannesburg to take a 1-0 lead in the three-match series.",
-          "image": "https://e0.365dm.com/26/12/1920x1080/skysports-gus-atkinson-england_7438213.jpg?20261220131856"
-        },
-        {
-          "title": "Arsenal gifted two own goals in comfortable victory",
-          "link": "https://www.skysports.com/watch/video/13626077/charlton-0-3-arsenal-wsl-highlights",
-          "published": "2026-12-20",
-          "summary": "Highlights of Charlton against Arsenal in the Women's Super League.",
-          "image": "https://e2.365dm.com/26/12/1920x1080/skysports-football-wsl_7438276.jpg?20261220141201"
-        },
-        {
-          "title": "Man City put five past Everton in dominant display",
-          "link": "https://www.skysports.com/watch/video/13626082/manchester-city-5-1-everton-womens-super-league-highlights",
-          "published": "2026-12-20",
-          "summary": "Highlights of the Women's Super League match between Manchester City and Everton.",
-          "image": "https://e0.365dm.com/26/12/1920x1080/skysports-football-wsl_7438285.jpg?20261220141655"
-        },
-        {
-          "title": "Fowler fires in Man City's fourth!",
-          "link": "https://www.skysports.com/watch/video/13626071/mary-fowler-fires-in-manchester-citys-fourth",
-          "published": "2026-12-20",
-          "summary": "Mary Fowler finds the bottom corner to give Manchester City a 4-1 lead over Everton in their Women's Super League clash.",
-          "image": "https://e1.365dm.com/26/12/1920x1080/skysports-football-wsl_7438257.jpg?20261220135604"
-        },
-        {
-          "title": "Duran stars as Celtic cruise to win at Aberdeen",
-          "link": "https://www.skysports.com/football/aberdeen-vs-celtic/report/558441",
-          "published": "2026-12-20",
-          "summary": "In-form Camilo Duran struck again as Celtic won 3-0 at Aberdeen to keep the pressure on Rangers in the race for the Scottish Premiership title.",
-          "image": "https://e1.365dm.com/26/12/1920x1080/skysports-celtic-aberdeen-camilo_7438159.jpg?20261220123829"
-        },
-        {
-          "title": "McCowan adds third for Celtic after Armstrong error",
-          "link": "https://www.skysports.com/watch/video/13626067/luke-mccowan-adds-third-for-celtic-after-stuart-armstrong-error",
-          "published": "2026-12-20",
-          "summary": "Luke McCowan fired in Celtic's third goal against Aberdeen at Pittodrie in the Scottish Premiership after Stuart Armstrong error.",
-          "image": "https://e0.365dm.com/26/12/1920x1080/skysports-luke-mccowan-mccowan-goal_7438252.jpg?20261220134735"
-        },
-        {
-          "title": "'Didn't need to do that!' - Charlton concede calamitous OG",
-          "link": "https://www.skysports.com/watch/video/13626060/charlton-vs-arsenal-a-wonderful-finish-in-the-wrong-net-ashleigh-neville-scores-charltons-second-own-goal-against-arsenal",
-          "published": "2026-12-20",
-          "summary": "Charlton score an own goal against Arsenal in their WSL match, this time by Ashleigh Neville.",
-          "image": "https://e1.365dm.com/26/12/1920x1080/skysports-football-wsl_7438235.jpg?20261220133726"
-        },
-        {
-          "title": "Van den Berg doubles Celtic's lead with powerful strike!",
-          "link": "https://www.skysports.com/watch/video/13626045/joel-van-den-berg-doubles-celtic-lead-with-powerful-strike",
-          "published": "2026-12-20",
-          "summary": "Joel van den Berg doubled Celtic's lead with a powerful strike against Aberdeen at Pittodrie in the Scottish Premiership.",
-          "image": "https://e2.365dm.com/26/12/1920x1080/skysports-van-den-berg-jvdb-goal-celtic_7438189.jpg?20261220125338"
-        },
-        {
-          "title": "Pochettino was once his 'protection', now Arteta is the benchmark",
-          "link": "https://www.bbc.co.uk/sport/football/articles/cr15e59v5ggdo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-19",
-          "summary": "Mikel Arteta has overseen a big transformation at Arsenal since taking charge in his first managerial role seven years ago, but what lies ahead for the Spaniard?",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5cb2/live/8e1253c0-fb2a-11f1-8cff-032d5705a4e0.jpg"
-        },
-        {
-          "title": "Gakpo nets twice as Liverpool beat Spurs to keep pressure on top two",
-          "link": "https://www.bbc.co.uk/sport/football/videos/cx8dvllr906vo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-19",
-          "summary": "Cody Gakpo's double gives Liverpool a 2-1 win over Tottenham in a tightly contested fixture, to move third in the Premier League.",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2ca6/live/64d88f80-fbe6-11f1-b462-6bbda1ac84cb.jpg"
-        },
-        {
-          "title": "Haaland scores twice as Man City beat Hull to keep pressure on Arsenal",
-          "link": "https://www.bbc.co.uk/sport/football/videos/ck868ee7wx5no?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-19",
-          "summary": "Erling Haaland scores either side of half-time to give Manchester City just their second win in the Premier League in two months, with a 2-1 victory over Hull City at the Etihad to move to within thre...",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1641/live/bb0414a0-fbe7-11f1-b462-6bbda1ac84cb.jpg"
+          "summary": "Kevin Danso's dramatic late equaliser helps Sunderland battle back from two goals down to earn a crucial point against Premier League relegation rivals Crystal Palace at the Stadium of Light.",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d967/live/91664720-fc92-11f1-857b-116d6e26972c.jpg"
         }
       ],
       "highlights": [
@@ -123,18 +123,39 @@
       "name": "Championship",
       "articles": [
         {
+          "title": "England assistant Barry on Ipswich job shortlist",
+          "link": "https://www.bbc.co.uk/sport/football/articles/cwp99rp8emgzo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-21",
+          "summary": "England assistant manager Anthony Barry is among the names shortlisted by Ipswich Town as they seek a successor to Gary O'Neil, the BBC understands.",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d74e/live/91fb3510-fd4b-11f1-846a-eb263a05727a.jpg"
+        },
+        {
+          "title": "Watch: Partick, County & Clyde stay top of SPFL divisions",
+          "link": "https://www.bbc.co.uk/sport/football/videos/cmd773l8zg39o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-21",
+          "summary": "Watch the best of the action from the weekend's action in the Scottish Championship, League 1 and League 2.",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bb02/live/99001ce0-eb5e-11f0-b5f7-49f0357294ff.jpg"
+        },
+        {
+          "title": "From Irish league to Championship star: The rise of Jack Moylan",
+          "link": "https://www.skysports.com/football/news/12040/13618815/jack-moylan-cardiff-city-forwards-rise-from-irish-league-to-championship-star",
+          "published": "2026-12-21",
+          "summary": "Jack Moylan still has to pinch himself on occasion at how far he has come in such a short time.",
+          "image": "https://e2.365dm.com/26/12/1920x1080/skysports-efl-championship_7422146.jpg?20261202081912"
+        },
+        {
+          "title": "World Darts Championship: 'Ruthless from flawlas' - Pizza-delivery driver wins again!",
+          "link": "https://www.skysports.com/darts/live-blog/12040/13626026/world-darts-championship-rob-cross-archie-self-luke-humphries-and-nathan-aspinall-all-in-second-round-action-at-alexandra-palace",
+          "published": "2026-12-21",
+          "summary": "",
+          "image": "https://e2.365dm.com/26/12/1920x1080/skysports-adam-gawlas-darts_7439458.jpg?20261221170043"
+        },
+        {
           "title": "'Disappointing and embarrassing' - what now for Bristol City?",
           "link": "https://www.bbc.co.uk/sport/football/articles/cwzr5r0zngn6o?at_medium=RSS&at_campaign=rss",
           "published": "2026-12-20",
           "summary": "Defeat to Cardiff City has sent managerless Bristol City into the Championship bottom three for the first time since March 2017 with uncertainty on the pitch and in the dugout plus significant disquie...",
           "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9145/live/56922590-fbef-11f1-867a-df84f06698d8.jpg"
-        },
-        {
-          "title": "World Darts Championship LIVE! Cullen vs Williams to come after Gilding wins",
-          "link": "https://www.skysports.com/darts/live-blog/12040/13625576/world-darts-championship-beau-greaves-luke-littler-and-ricky-evans-all-in-second-round-action-at-alexandra-palace",
-          "published": "2026-12-20",
-          "summary": "",
-          "image": "https://e2.365dm.com/26/12/1920x1080/skysports-joe-cullen-scott-williams_7438191.jpg?20261220125430"
         },
         {
           "title": "92 of 92: 'Shambolic' Rotherham struggling to arrest slide",
@@ -154,15 +175,7 @@
     },
     "league_one": {
       "name": "League One",
-      "articles": [
-        {
-          "title": "Cleverley leaves Plymouth to take over at Rosenborg",
-          "link": "https://www.bbc.co.uk/sport/football/articles/cw8dvd0yj970o?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-20",
-          "summary": "Tom Cleverley leaves his role as head coach at League One side Plymouth Argyle to take over Norwegian club Rosenborg.",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/16a2/live/60fd8af0-fbb4-11f1-9e45-9b61e08bd868.jpg"
-        }
-      ],
+      "articles": [],
       "highlights": [
         {
           "title": "League One highlights this week - Week Highlights",
@@ -173,15 +186,7 @@
     },
     "league_two": {
       "name": "League Two",
-      "articles": [
-        {
-          "title": "McClaren takes interim charge of Rotherham after Bruce sacking",
-          "link": "https://www.bbc.co.uk/sport/football/articles/cqx2vzknk8p8o?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-19",
-          "summary": "League Two strugglers Rotherham United sack boss Alex Bruce after less than five months in charge and replace him with head of football Steve McClaren.",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2255/live/1f79a1a0-fbea-11f1-83aa-1be806eb3ef7.png"
-        }
-      ],
+      "articles": [],
       "highlights": [
         {
           "title": "League Two highlights this week - Week Highlights",
@@ -202,5 +207,10 @@
       ]
     }
   },
-  "standout_moments": []
+  "standout_moments": [
+    {
+      "moment": "Palace squander two-goal lead as Sunderland leave it late to earn point",
+      "link": "https://www.bbc.co.uk/sport/football/videos/cr4gn88p23xno?at_medium=RSS&at_campaign=rss"
+    }
+  ]
 }
