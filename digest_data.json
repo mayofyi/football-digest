@@ -1,10 +1,31 @@
 {
-  "generated_date": "2026-12-24",
-  "week_ending": "December 24, 2026",
+  "generated_date": "2026-12-25",
+  "week_ending": "December 25, 2026",
   "divisions": {
     "premier_league": {
       "name": "Premier League",
       "articles": [
+        {
+          "title": "Britain's Cameron beats Mayer to retain world titles",
+          "link": "https://www.skysports.com/boxing/news/12040/13627332/chantelle-cameron-beats-mikaela-mayer-on-jake-paul-vs-cedric-doumbe-card-to-retain-wbo-and-wba-super-welterweight-world-titles",
+          "published": "2026-12-25",
+          "summary": "Britain's Chantelle Cameron beat Mikaela Mayer by unanimous decision in their rematch to retain her WBO and WBA super-welterweight world titles in Dubai on Thursday.",
+          "image": "https://e0.365dm.com/26/12/1920x1080/skysports-boxing-chantelle-cameron_7441105.jpg?20261224223828"
+        },
+        {
+          "title": "Best tries from the 2026 Super League season!",
+          "link": "https://www.skysports.com/watch/video/13607926/super-league-top-tries-from-the-2026-season",
+          "published": "2026-12-25",
+          "summary": "Check out the top tries from the 2026 Super League season.",
+          "image": "https://e0.365dm.com/26/11/1920x1080/skysports-rugbyleague-superleague_7396882.jpg?20261104131310"
+        },
+        {
+          "title": "Who will be football's winners and losers in 2027? BBC Sport predictions",
+          "link": "https://www.bbc.co.uk/sport/football/articles/c6pqr0xz1zzeo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-24",
+          "summary": "BBC Sport predict who will be the big winners and losers this season in the Premier League, WSL, Europe and Women's World Cup.",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e52b/live/35ee9f40-fc75-11f1-83aa-1be806eb3ef7.png"
+        },
         {
           "title": "Sutton's predictions v Everything Everything drummer Michael Spearman",
           "link": "https://www.bbc.co.uk/sport/football/articles/cme33101z2pzo?at_medium=RSS&at_campaign=rss",
@@ -55,27 +76,6 @@
           "image": "https://e1.365dm.com/26/08/1920x1080/skysports-richarlison-spurs_7311774.jpg?20260801123906"
         },
         {
-          "title": "Bottom at Christmas: How Man Utd are pulling off the reverse Leicester",
-          "link": "https://www.skysports.com/football/news/12040/13626472/man-utd-bottom-of-the-premier-league-at-christmas-a-reverse-leicester-where-bad-decisions-made-the-impossible-possible",
-          "published": "2026-12-24",
-          "summary": "Rock bottom. It has been said so often. New low. Old clich&#233;. But now it is literally true. Fifty-two years since relegation. Ninety since being bottom at Christmas. Pound for pound, has there eve...",
-          "image": "https://e2.365dm.com/26/12/1920x1080/skysports-bruno-fernandes-manchester-united_7440980.jpg?20261224122327"
-        },
-        {
-          "title": "Is it time for Donnarumma to be replaced as Man City No 1?",
-          "link": "https://www.skysports.com/football/news/12040/13626785/gianluigi-donnarumma-should-man-city-goalkeeper-be-replaced-after-several-high-profile-mistakes",
-          "published": "2026-12-24",
-          "summary": "Gianluigi Donnarumma is under pressure as Manchester City's goalkeeper. The mistakes just keep on coming.",
-          "image": "https://e0.365dm.com/26/09/1920x1080/skysports-gianluigi-donnarumma_7351973.jpg?20260915093227"
-        },
-        {
-          "title": "Premier League stars name their team-mates 'firsts'!",
-          "link": "https://www.skysports.com/watch/video/13627230/premier-league-firsts-on-their-phone-arguing-with-the-ref-in-the-gym",
-          "published": "2026-12-24",
-          "summary": "Who is first on their phone after a game? Who is first to complain about the weather? Who would be first to argue with a ref? Premier League stars name their team-mates 'firsts'!",
-          "image": "https://e0.365dm.com/26/12/1920x1080/skysports-premier-league-firsts_7440965.jpg?20261224113118"
-        },
-        {
           "title": "Ronaldo scores 992nd goal as Al-Nassr win Super Cup",
           "link": "https://www.bbc.co.uk/sport/football/articles/cwdrrdlv1z56o?at_medium=RSS&at_campaign=rss",
           "published": "2026-12-23",
@@ -83,18 +83,18 @@
           "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2dc6/live/404451c0-ff03-11f1-9fa6-cf13276c3d88.jpg"
         },
         {
-          "title": "Rogers joins Bellingham in receiving council's highest honour",
-          "link": "https://www.bbc.co.uk/news/articles/cx988e1vrjreo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-23",
-          "summary": "Dudley Borough Council awards its highest honour to Halesowen-born footballer Morgan Rogers.",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7102/live/a4324f80-ff16-11f1-aebd-79a7a320d3e1.jpg"
-        },
-        {
           "title": "The lost art of nicknames, and why Brazilians are dropping them",
           "link": "https://www.bbc.co.uk/sport/football/articles/ck987n03gqyvo?at_medium=RSS&at_campaign=rss",
           "published": "2026-12-23",
           "summary": "Where once we had Ricardo 'Harry Potter' Quaresma and the 'Eighth King of Rome', it now seems the art of a good nickname in football is dying out.",
           "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/31de/live/5dc2e850-ee8d-11f1-abd1-5701c4c00f42.jpg"
+        },
+        {
+          "title": "Rogers joins Bellingham in receiving council's highest honour",
+          "link": "https://www.bbc.co.uk/news/articles/cx988e1vrjreo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-23",
+          "summary": "Dudley Borough Council awards its highest honour to Halesowen-born footballer Morgan Rogers.",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7102/live/a4324f80-ff16-11f1-aebd-79a7a320d3e1.jpg"
         },
         {
           "title": "Celtic to 'robustly' defend O'Neill over 'misjudged' SFA charge",
@@ -123,11 +123,25 @@
       "name": "Championship",
       "articles": [
         {
+          "title": "'Very dangerous' Van Veen 'confident' of denying Littler three-peat",
+          "link": "https://www.skysports.com/darts/news/12040/13626875/world-darts-championship-gian-van-veen-confident-of-title-run-and-takes-lessons-from-past-near-miss-to-luke-littler",
+          "published": "2026-12-25",
+          "summary": "Gian van Veen insists he is more confident than ever of challenging for a maiden World Darts Championship title and believes he can use the experience of missing out to Luke Littler last year to his a...",
+          "image": "https://e0.365dm.com/26/12/1920x1080/skysports-gian-van-veen-darts_7440687.jpg?20261223181701"
+        },
+        {
           "title": "Barry to remain with England as Ipswich move off",
           "link": "https://www.bbc.co.uk/sport/football/articles/c674480gm220o?at_medium=RSS&at_campaign=rss",
           "published": "2026-12-24",
           "summary": "Anthony Barry will remain as England assistant manager after talks for him to become the new Ipswich Town head coach were ended.",
           "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d2a0/live/0fb5d940-ff92-11f1-9dfe-497ae87e6995.jpg"
+        },
+        {
+          "title": "Buoyant Boro, Moylan & Morrison excel - Parkin's half-term Championship report",
+          "link": "https://www.bbc.co.uk/sport/football/articles/cq39g92mypero?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-24",
+          "summary": "Final Score pundit Sam Parkin puts together his top performers in the Championship so far this campaign.",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/065c/live/2a22ab00-feca-11f1-83aa-1be806eb3ef7.png"
         },
         {
           "title": "Price, Clayton, Aspinall... why the exodus of star names at the Worlds?",
@@ -137,39 +151,11 @@
           "image": "https://e1.365dm.com/26/12/1920x1080/skysports-gerwyn-price-darts_7440981.jpg?20261224122634"
         },
         {
-          "title": "How will promotion race unfold over Christmas? - Championship Catch-up",
-          "link": "https://www.skysports.com/football/news/12040/13627031/how-will-promotion-race-unfold-over-christmas-championship-catch-up",
-          "published": "2026-12-24",
-          "summary": "",
-          "image": "https://e2.365dm.com/26/12/1920x1080/skysports-efl-championship_7440423.jpg?20261223101116"
-        },
-        {
-          "title": "Epic walk-ons, huge shocks and history making! - Memorable moments from Worlds so far",
-          "link": "https://www.skysports.com/watch/video/13626521/world-darts-championship-memorable-moments-so-far-from-2027-tournament",
-          "published": "2026-12-24",
-          "summary": "Take a look at some of the most memorable moments so far from the 2027 World Darts Championship.",
-          "image": "https://e2.365dm.com/26/12/1920x1080/skysports-darts-worlds_7439364.jpg?20261221150254"
-        },
-        {
-          "title": "Van Gerwen keeps pushing forward in 'weirdest World Championship ever'",
-          "link": "https://www.skysports.com/darts/news/12040/13627122/michael-van-gerwen-impresses-in-weirdest-world-championship-ever-to-continue-title-challenge-at-alexandra-palace",
-          "published": "2026-12-24",
-          "summary": "Michael van Gerwen says winning matches is \"the best medicine\" after overcoming an eye issue to reach the third round in what he called the \"weirdest World Championship ever\".",
-          "image": "https://e2.365dm.com/26/12/1920x1080/skysports-van-gerwen-darts_7440795.jpg?20261223235944"
-        },
-        {
           "title": "West Brom 'great escape' hero Hoult dies aged 54",
           "link": "https://www.bbc.co.uk/sport/football/articles/cwm22zzy3yj8o?at_medium=RSS&at_campaign=rss",
           "published": "2026-12-23",
           "summary": "West Bromwich Albion confirm that former goalkeeper Russell Hoult - who starred in their 'great escape' season - has died at the age of 54.",
           "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9b37/live/7a276660-ff13-11f1-aebd-79a7a320d3e1.jpg"
-        },
-        {
-          "title": "Sunderland's Brobbey suffers 'significant' injury setback",
-          "link": "https://www.bbc.co.uk/sport/football/articles/cv5yy3ye4z0wo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-23",
-          "summary": "Sunderland manager Regis le Bris says forward Brian Brobbey has suffered a \"significant\" new injury that will delay his return to action.",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/04a7/live/e2ffbca0-fee6-11f1-9f6b-0f12987c0a22.jpg"
         },
         {
           "title": "'I won't be a Grinch' - will struggling sides be able to enjoy Christmas?",
@@ -179,11 +165,11 @@
           "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/29fa/live/266c59e0-fd42-11f1-846a-eb263a05727a.jpg"
         },
         {
-          "title": "Watch: Partick, County & Clyde stay top of SPFL divisions",
-          "link": "https://www.bbc.co.uk/sport/football/videos/cmd773l8zg39o?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-21",
-          "summary": "Watch the best of the action from the weekend's action in the Scottish Championship, League 1 and League 2.",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bb02/live/99001ce0-eb5e-11f0-b5f7-49f0357294ff.jpg"
+          "title": "Sunderland's Brobbey suffers 'significant' injury setback",
+          "link": "https://www.bbc.co.uk/sport/football/articles/cv5yy3ye4z0wo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-23",
+          "summary": "Sunderland manager Regis le Bris says forward Brian Brobbey has suffered a \"significant\" new injury that will delay his return to action.",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/04a7/live/e2ffbca0-fee6-11f1-9f6b-0f12987c0a22.jpg"
         }
       ],
       "highlights": [
@@ -196,15 +182,7 @@
     },
     "league_one": {
       "name": "League One",
-      "articles": [
-        {
-          "title": "Oxford given January transfer fee restriction",
-          "link": "https://www.bbc.co.uk/sport/football/articles/cwzdd19mz66vo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-23",
-          "summary": "Oxford United are given a transfer restriction by the English Football League (EFL) that will prevent them from paying fees for new signings in January.",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4ae0/live/77478de0-fee5-11f1-9f6b-0f12987c0a22.jpg"
-        }
-      ],
+      "articles": [],
       "highlights": [
         {
           "title": "League One highlights this week - Week Highlights",
@@ -248,10 +226,6 @@
     {
       "moment": "Price, Clayton, Aspinall... why the exodus of star names at the Worlds?",
       "link": "https://www.skysports.com/darts/news/12040/13627180/world-darts-championship-sky-sports-pundit-mark-webster-on-luke-littler-and-luke-humphries-and-he-explains-the-mass-exodus-of-star-names"
-    },
-    {
-      "moment": "Epic walk-ons, huge shocks and history making! - Memorable moments from Worlds so far",
-      "link": "https://www.skysports.com/watch/video/13626521/world-darts-championship-memorable-moments-so-far-from-2027-tournament"
     }
   ]
 }
