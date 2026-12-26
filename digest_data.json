@@ -1,30 +1,58 @@
 {
-  "generated_date": "2026-12-25",
-  "week_ending": "December 25, 2026",
+  "generated_date": "2026-12-26",
+  "week_ending": "December 26, 2026",
   "divisions": {
     "premier_league": {
       "name": "Premier League",
       "articles": [
         {
-          "title": "Britain's Cameron beats Mayer to retain world titles",
-          "link": "https://www.skysports.com/boxing/news/12040/13627332/chantelle-cameron-beats-mikaela-mayer-on-jake-paul-vs-cedric-doumbe-card-to-retain-wbo-and-wba-super-welterweight-world-titles",
-          "published": "2026-12-25",
-          "summary": "Britain's Chantelle Cameron beat Mikaela Mayer by unanimous decision in their rematch to retain her WBO and WBA super-welterweight world titles in Dubai on Thursday.",
-          "image": "https://e0.365dm.com/26/12/1920x1080/skysports-boxing-chantelle-cameron_7441105.jpg?20261224223828"
+          "title": "Why Donnarumma is struggling - and what Man City should do",
+          "link": "https://www.bbc.co.uk/sport/football/articles/cm4gg503g18yo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-26",
+          "summary": "Tony Pulis explains how he would deal with a goalkeeper who is making as many mistakes as Manchester City's Gianluigi Donnarumma has this season.",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9131/live/c410aea0-ff20-11f1-884f-bfae41121104.jpg"
         },
         {
-          "title": "Best tries from the 2026 Super League season!",
-          "link": "https://www.skysports.com/watch/video/13607926/super-league-top-tries-from-the-2026-season",
-          "published": "2026-12-25",
-          "summary": "Check out the top tries from the 2026 Super League season.",
-          "image": "https://e0.365dm.com/26/11/1920x1080/skysports-rugbyleague-superleague_7396882.jpg?20261104131310"
+          "title": "The reasons behind Liverpool's curious running stats",
+          "link": "https://www.bbc.co.uk/sport/football/articles/cx8ddj6vj82no?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-26",
+          "summary": "Liverpool are running less than their Premier League rivals but sprinting more - are they working smarter or is Andoni Iraola having to compromise?",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1e9c/live/0f557cb0-ff85-11f1-9fa0-6d7365de9e4a.jpg"
         },
         {
-          "title": "Who will be football's winners and losers in 2027? BBC Sport predictions",
-          "link": "https://www.bbc.co.uk/sport/football/articles/c6pqr0xz1zzeo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-24",
-          "summary": "BBC Sport predict who will be the big winners and losers this season in the Premier League, WSL, Europe and Women's World Cup.",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e52b/live/35ee9f40-fc75-11f1-83aa-1be806eb3ef7.png"
+          "title": "Unlicensed betting sponsors to be banned from Premier League",
+          "link": "https://www.bbc.co.uk/sport/football/articles/cr5yyxjyqgppo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-26",
+          "summary": "Gambling firms not licensed in the UK will be banned from sponsoring sports teams - including Premier League clubs - as part of a government crackdown.",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7a6a/live/612004c0-ff9e-11f1-ac92-95e673322aa2.jpg"
+        },
+        {
+          "title": "How to follow the Premier League on the BBC this weekend",
+          "link": "https://www.bbc.co.uk/sport/football/articles/cp30ggvqj0do?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-26",
+          "summary": "Our Ask Me Anything team explains how to follow midweek matches from gameweek 16 of the Premier League season on the BBC.",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/90d4/live/5ecb1430-fe1d-11f1-857b-116d6e26972c.jpg"
+        },
+        {
+          "title": "English spinner Chohan taken to hospital after on-field collision in Big Bash",
+          "link": "https://www.skysports.com/cricket/news/12040/13627498/jafer-chohan-english-spinner-taken-to-hospital-after-collision-with-sydney-sixers-team-mate-in-big-bash-league",
+          "published": "2026-12-26",
+          "summary": "English spin bowler Jafer Chohan was taken to hospital after colliding with a team-mate during Sydney Sixers' match against Brisbane Heat in the Big Bash League.",
+          "image": "https://e2.365dm.com/26/12/1920x1080/skysports-jafer-chohan-big-bash-league_7441701.jpg?20261226134742"
+        },
+        {
+          "title": "'We are working on it' - Pochettino gives Man Utd January transfer plans update",
+          "link": "https://www.skysports.com/watch/video/13627503/mauricio-pochettino-gives-manchester-united-january-transfer-plans-update-we-are-working-on-it",
+          "published": "2026-12-26",
+          "summary": "Ahead of Manchester United's Premier League clash against Nottingham Forest, Mauricio Pochettino gives an update on the club's plans for the January transfer window.",
+          "image": "https://e2.365dm.com/26/12/1920x1080/skysports-man-utd-mauricio-pochettino_7441765.jpg?20261226143953"
+        },
+        {
+          "title": "Lampard offers Alonso backing ahead of Chelsea reunion",
+          "link": "https://www.skysports.com/football/news/12040/13627141/frank-lampard-lends-support-to-xabi-alonso-and-says-chelsea-will-return-to-top-in-future",
+          "published": "2026-12-26",
+          "summary": "Frank Lampard has given his backing to Chelsea manager Xabi Alonso as the Coventry boss prepares to face his former club.",
+          "image": "https://e2.365dm.com/26/12/1920x1080/skysports-xabi-alonso-frank-lampard_7440774.jpg?20261223221138"
         },
         {
           "title": "Sutton's predictions v Everything Everything drummer Michael Spearman",
@@ -34,11 +62,11 @@
           "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3a63/live/d7dc3750-fd5f-11f1-b462-6bbda1ac84cb.png"
         },
         {
-          "title": "Yeboah, Asprilla, Wanchope - who is your club's cult hero?",
-          "link": "https://www.bbc.co.uk/sport/football/articles/c5vg21m8emlro?at_medium=RSS&at_campaign=rss",
+          "title": "Who will be football's winners and losers in 2027? BBC Sport predictions",
+          "link": "https://www.bbc.co.uk/sport/football/articles/c6pqr0xz1zzeo?at_medium=RSS&at_campaign=rss",
           "published": "2026-12-24",
-          "summary": "Every club has a cult hero. We've remembered 10 of the Premier League's greatest, and would love to hear your stories, too.",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3515/live/0bf81b50-f318-11f1-99b6-a35a62fa4264.png"
+          "summary": "BBC Sport predict who will be the big winners and losers this season in the Premier League, WSL, Europe and Women's World Cup.",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e52b/live/35ee9f40-fc75-11f1-83aa-1be806eb3ef7.png"
         },
         {
           "title": "Chasing Messi and solving No 9 issue - inside Raphinha's brilliant season",
@@ -48,11 +76,11 @@
           "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/04c9/live/72741990-fef5-11f1-b2da-2b3f653cd9b4.jpg"
         },
         {
-          "title": "Liverpool favour Fajardo as new technical director",
-          "link": "https://www.bbc.co.uk/sport/football/articles/cmwyyxrj9g3wo?at_medium=RSS&at_campaign=rss",
+          "title": "Yeboah, Asprilla, Wanchope - who is your club's cult hero?",
+          "link": "https://www.bbc.co.uk/sport/football/articles/c5vg21m8emlro?at_medium=RSS&at_campaign=rss",
           "published": "2026-12-24",
-          "summary": "Real Betis sporting director Manu Fajardo is expected to become Liverpool's technical director after the January transfer window.",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4ee7/live/a0df5480-ff85-11f1-9fa0-6d7365de9e4a.jpg"
+          "summary": "Every club has a cult hero. We've remembered 10 of the Premier League's greatest, and would love to hear your stories, too.",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3515/live/0bf81b50-f318-11f1-99b6-a35a62fa4264.png"
         },
         {
           "title": "Quiz: Can you guess our EFL festive footballers XI?",
@@ -62,18 +90,11 @@
           "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/955e/live/862ea090-fd5b-11f1-bba1-1dc7aaef0ea9.jpg"
         },
         {
-          "title": "Triumph, heartache & towels - Welsh football's year",
-          "link": "https://www.bbc.co.uk/sport/football/articles/crd911y1n7n7o?at_medium=RSS&at_campaign=rss",
+          "title": "Liverpool favour Fajardo as new technical director",
+          "link": "https://www.bbc.co.uk/sport/football/articles/cmwyyxrj9g3wo?at_medium=RSS&at_campaign=rss",
           "published": "2026-12-24",
-          "summary": "BBC Sport Wales takes a light-hearted look back at the big moments in Welsh football in 2026.",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a3a5/live/379d55f0-fec0-11f1-b629-6b90790b66f4.jpg"
-        },
-        {
-          "title": "Transfer Centre LIVE! Richarlison leaves Spurs to join Trabzonspor",
-          "link": "https://www.skysports.com/football/live-blog/12040/12476234/transfer-centre-live-football-transfer-news-updates-and-rumours",
-          "published": "2026-12-24",
-          "summary": "",
-          "image": "https://e1.365dm.com/26/08/1920x1080/skysports-richarlison-spurs_7311774.jpg?20260801123906"
+          "summary": "Real Betis sporting director Manu Fajardo is expected to become Liverpool's technical director after the January transfer window.",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4ee7/live/a0df5480-ff85-11f1-9fa0-6d7365de9e4a.jpg"
         },
         {
           "title": "Ronaldo scores 992nd goal as Al-Nassr win Super Cup",
@@ -88,27 +109,6 @@
           "published": "2026-12-23",
           "summary": "Where once we had Ricardo 'Harry Potter' Quaresma and the 'Eighth King of Rome', it now seems the art of a good nickname in football is dying out.",
           "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/31de/live/5dc2e850-ee8d-11f1-abd1-5701c4c00f42.jpg"
-        },
-        {
-          "title": "Rogers joins Bellingham in receiving council's highest honour",
-          "link": "https://www.bbc.co.uk/news/articles/cx988e1vrjreo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-23",
-          "summary": "Dudley Borough Council awards its highest honour to Halesowen-born footballer Morgan Rogers.",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7102/live/a4324f80-ff16-11f1-aebd-79a7a320d3e1.jpg"
-        },
-        {
-          "title": "Celtic to 'robustly' defend O'Neill over 'misjudged' SFA charge",
-          "link": "https://www.bbc.co.uk/sport/football/articles/c6j99jmnlx8vo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-23",
-          "summary": "Celtic will \"robustly\" defend manager Martin O'Neill against a \"misjudged\" charge for comments made following their defeat at Hearts.",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/203e/live/454169c0-fed5-11f1-83aa-1be806eb3ef7.png"
-        },
-        {
-          "title": "McInnes 'pretty sure' of Penrice deal & hints at Bouanani talks",
-          "link": "https://www.bbc.co.uk/sport/football/articles/cqdrrj76y1n1o?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-23",
-          "summary": "Manager Derek McInnes expects left-back James Penrice to stay at Rangers after his loan deal from AEK Athens finishes.",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2e3b/live/2dd72ee0-fec7-11f1-857b-116d6e26972c.png"
         }
       ],
       "highlights": [
@@ -123,11 +123,18 @@
       "name": "Championship",
       "articles": [
         {
-          "title": "'Very dangerous' Van Veen 'confident' of denying Littler three-peat",
-          "link": "https://www.skysports.com/darts/news/12040/13626875/world-darts-championship-gian-van-veen-confident-of-title-run-and-takes-lessons-from-past-near-miss-to-luke-littler",
-          "published": "2026-12-25",
-          "summary": "Gian van Veen insists he is more confident than ever of challenging for a maiden World Darts Championship title and believes he can use the experience of missing out to Luke Littler last year to his a...",
-          "image": "https://e0.365dm.com/26/12/1920x1080/skysports-gian-van-veen-darts_7440687.jpg?20261223181701"
+          "title": "Bristol City hold talks with Oxford boss Ramsey",
+          "link": "https://www.bbc.co.uk/sport/football/articles/cx300n90d6p0o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-26",
+          "summary": "Oxford United boss Aaron Ramsey holds talks with Championship side Bristol City over their head coach vacancy.",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5d0f/live/0368ca00-012a-11f2-b23c-992667df8a33.jpg"
+        },
+        {
+          "title": "Brereton Diaz heads Sheff Utd past Boro",
+          "link": "https://www.skysports.com/football/sheffield-united-vs-middlesbrough/report/560770",
+          "published": "2026-12-26",
+          "summary": "Middlesbrough saw their four-match unbeaten run come to an end as they were beaten 1-0 by Sheffield United.",
+          "image": "https://e1.365dm.com/26/12/1920x1080/skysports-sheffield-united_7441670.jpg?20261226125831"
         },
         {
           "title": "Barry to remain with England as Ipswich move off",
@@ -144,13 +151,6 @@
           "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/065c/live/2a22ab00-feca-11f1-83aa-1be806eb3ef7.png"
         },
         {
-          "title": "Price, Clayton, Aspinall... why the exodus of star names at the Worlds?",
-          "link": "https://www.skysports.com/darts/news/12040/13627180/world-darts-championship-sky-sports-pundit-mark-webster-on-luke-littler-and-luke-humphries-and-he-explains-the-mass-exodus-of-star-names",
-          "published": "2026-12-24",
-          "summary": "'The seeds have not played well enough' - Sky Sports' pundit Mark Webster explains why there have been so many upsets at this year's World Darts Championship.",
-          "image": "https://e1.365dm.com/26/12/1920x1080/skysports-gerwyn-price-darts_7440981.jpg?20261224122634"
-        },
-        {
           "title": "West Brom 'great escape' hero Hoult dies aged 54",
           "link": "https://www.bbc.co.uk/sport/football/articles/cwm22zzy3yj8o?at_medium=RSS&at_campaign=rss",
           "published": "2026-12-23",
@@ -158,18 +158,11 @@
           "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9b37/live/7a276660-ff13-11f1-aebd-79a7a320d3e1.jpg"
         },
         {
-          "title": "'I won't be a Grinch' - will struggling sides be able to enjoy Christmas?",
-          "link": "https://www.bbc.co.uk/sport/football/articles/cwj335gmke2xo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-23",
-          "summary": "What does a relegation fight mean for Christmas? Championship bosses shed light on what demands will be on their players.",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/29fa/live/266c59e0-fd42-11f1-846a-eb263a05727a.jpg"
-        },
-        {
-          "title": "Sunderland's Brobbey suffers 'significant' injury setback",
-          "link": "https://www.bbc.co.uk/sport/football/articles/cv5yy3ye4z0wo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-23",
-          "summary": "Sunderland manager Regis le Bris says forward Brian Brobbey has suffered a \"significant\" new injury that will delay his return to action.",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/04a7/live/e2ffbca0-fee6-11f1-9f6b-0f12987c0a22.jpg"
+          "title": "Watch: Partick, County & Clyde stay top of SPFL divisions",
+          "link": "https://www.bbc.co.uk/sport/football/videos/cmd773l8zg39o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-21",
+          "summary": "Watch the best of the action from the weekend's action in the Scottish Championship, League 1 and League 2.",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bb02/live/99001ce0-eb5e-11f0-b5f7-49f0357294ff.jpg"
         }
       ],
       "highlights": [
@@ -216,16 +209,12 @@
   },
   "standout_moments": [
     {
-      "moment": "Chasing Messi and solving No 9 issue - inside Raphinha's brilliant season",
-      "link": "https://www.bbc.co.uk/sport/football/articles/cmdxx9xkz5d9o?at_medium=RSS&at_campaign=rss"
-    },
-    {
       "moment": "Alysson double helps 10-man Villa beat Chelsea to extend unbeaten run",
       "link": "https://www.bbc.co.uk/sport/football/videos/cxj05vve9lr1o?at_medium=RSS&at_campaign=rss"
     },
     {
-      "moment": "Price, Clayton, Aspinall... why the exodus of star names at the Worlds?",
-      "link": "https://www.skysports.com/darts/news/12040/13627180/world-darts-championship-sky-sports-pundit-mark-webster-on-luke-littler-and-luke-humphries-and-he-explains-the-mass-exodus-of-star-names"
+      "moment": "Chasing Messi and solving No 9 issue - inside Raphinha's brilliant season",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cmdxx9xkz5d9o?at_medium=RSS&at_campaign=rss"
     }
   ]
 }
