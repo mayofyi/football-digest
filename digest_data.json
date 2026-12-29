@@ -1,23 +1,58 @@
 {
-  "generated_date": "2026-12-28",
-  "week_ending": "December 28, 2026",
+  "generated_date": "2026-12-29",
+  "week_ending": "December 29, 2026",
   "divisions": {
     "premier_league": {
       "name": "Premier League",
       "articles": [
         {
+          "title": "Aluko likely to lead Ipswich in next two games",
+          "link": "https://www.bbc.co.uk/sport/football/articles/c8lyyzkwv29do?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-29",
+          "summary": "Sone Aluko is likely to stay in charge of Ipswich Town for their next two Premier League games as they search for a replacement for Gary O'Neil.",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d367/live/9b04ead0-03a3-11f2-9391-51c9875fea60.jpg"
+        },
+        {
+          "title": "Youth, exits and a left-side issue - Arsenal's transfer dilemmas",
+          "link": "https://www.bbc.co.uk/sport/football/articles/cqvggey73kp7o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-29",
+          "summary": "BBC Sport analyses the circumstances that might dictate Arsenal's transfer business next month and in future windows.",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7565/live/354d9440-02cb-11f2-abcf-c1c05d62fe1b.jpg"
+        },
+        {
+          "title": "The amateur goalkeepers with millions of online fans",
+          "link": "https://www.bbc.co.uk/sport/football/articles/cm4gn9xpngz9o?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-29",
+          "summary": "In years gone by, most amateur players would play to a crowd of three men and a dog. Now, some have global audiences in the millions.",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8037/live/e17b1940-ed9f-11f1-99a1-253766e7ad8b.png"
+        },
+        {
+          "title": "The Welshman trying to improve world's second-worst team",
+          "link": "https://www.bbc.co.uk/sport/football/articles/ck240vvmr5dpo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-29",
+          "summary": "After working at numerous academies in the UK, 30-year-old Ewan Gunter is trying to develop football on the Caribbean island of Anguilla.",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9c45/live/e30bee70-e8e9-11f1-8808-1d4222955d7e.jpg"
+        },
+        {
+          "title": "England's batters crumble in second-Test defeat against South Africa",
+          "link": "https://www.skysports.com/cricket/news/12040/13628290/englands-batters-crumble-to-second-test-defeat-against-south-africa-as-kagiso-rabada-rips-through-tourists-top-order",
+          "published": "2026-12-29",
+          "summary": "A ferocious Kagiso Rabada decimated England's top order as Joe Root's side crumbled to a 191-run defeat on day four of the second Test, with South Africa levelling the three-match series 1-1 heading t...",
+          "image": "https://e2.365dm.com/26/12/1920x1080/skysports-joe-root_7443577.jpg?20261229164615"
+        },
+        {
+          "title": "Forrest: Celtic have proven 'dig deep' qualities for title race",
+          "link": "https://www.skysports.com/football/news/12040/13628364/james-forrest-celtic-have-proven-dig-in-deep-qualities-for-scottish-premiership-title-race",
+          "published": "2026-12-29",
+          "summary": "James Forrest insists Celtic have shown the ability to \"dig in deep\" as they again find themselves the chasers in the Scottish Premiership title race.",
+          "image": "https://e2.365dm.com/26/12/1920x1080/skysports-james-forrest-celtic_7443731.jpg?20261229144754"
+        },
+        {
           "title": "Everton owners at heart of crisis - but Moyes must also take blame",
           "link": "https://www.bbc.co.uk/sport/football/articles/c6jrr8v1y9e5o?at_medium=RSS&at_campaign=rss",
           "published": "2026-12-28",
-          "summary": "Everton's absentee owners are at the heart of latest crisis - but manager David Moyes cannot escape responsibility, says chief football writer Phil McNulty.",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d3a7/live/b94b37f0-02b4-11f2-8f7a-674c63c71558.jpg"
-        },
-        {
-          "title": "McNulty's Premier League half-term report: How have teams fared so far?",
-          "link": "https://www.bbc.co.uk/sport/football/articles/c64gg9rz24pxo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-28",
-          "summary": "BBC Sport chief football writer Phil McNulty gives his verdict on every Premier League team so far this season.",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a812/live/9e10a450-021b-11f2-bd56-651598cca0c5.jpg"
+          "summary": "Everton's absent owners are at the heart of the club's latest crisis - but manager David Moyes cannot escape responsibility, says chief football writer Phil McNulty.",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5338/live/0ee6d650-02fc-11f2-996e-cb8d17a9da07.jpg"
         },
         {
           "title": "Sutton's predictions v superstar DJ Paul Oakenfold",
@@ -25,6 +60,13 @@
           "published": "2026-12-28",
           "summary": "BBC Sport football expert Chris Sutton takes on superstar DJ Paul Oakenfold, plus the BBC readers and AI, with his predictions for the midweek Premier League fixtures.",
           "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9367/live/5dfd51a0-02b7-11f2-b462-6bbda1ac84cb.png"
+        },
+        {
+          "title": "McNulty's Premier League half-term report: How have teams fared so far?",
+          "link": "https://www.bbc.co.uk/sport/football/articles/c64gg9rz24pxo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-28",
+          "summary": "BBC Sport chief football writer Phil McNulty gives his verdict on every Premier League team so far this season.",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a812/live/9e10a450-021b-11f2-bd56-651598cca0c5.jpg"
         },
         {
           "title": "Scoring 1,000 goals would top winning Ballon d'Or - Ronaldo",
@@ -41,6 +83,13 @@
           "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/359b/live/42006d70-02e4-11f2-93fb-ad5532332e86.jpg"
         },
         {
+          "title": "Football Daily",
+          "link": "https://www.bbc.co.uk/sounds/play/p0pwgdry?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-28",
+          "summary": "David Moyes is getting booed by Everton fans, but should the complaints go elsewhere?",
+          "image": "https://ichef.bbci.co.uk/images/ic/240x135/p0pwgdss.jpg"
+        },
+        {
           "title": "'Player farming' and loyalty bonuses - inside football's loan market",
           "link": "https://www.bbc.co.uk/sport/football/articles/c6gmr3140r9zo?at_medium=RSS&at_campaign=rss",
           "published": "2026-12-28",
@@ -55,60 +104,11 @@
           "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/07f7/live/2c0f1940-feec-11f1-857b-116d6e26972c.png"
         },
         {
-          "title": "Hibs hit with double stand closure over pyrotechnics displays",
-          "link": "https://www.bbc.co.uk/sport/football/articles/cqkgg05yk2k8o?at_medium=RSS&at_campaign=rss",
+          "title": "EFL preview: Goodbye or good riddance to 2026?",
+          "link": "https://www.bbc.co.uk/sport/football/articles/cq3dd579rz92o?at_medium=RSS&at_campaign=rss",
           "published": "2026-12-28",
-          "summary": "Hibernian will have to close part of their North Stand for Scottish Premiership matches against St Mirren and Motherwell after the latest pyrotechnics displays by their supporters.",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7b69/live/5abe6990-02d3-11f2-abcf-c1c05d62fe1b.jpg"
-        },
-        {
-          "title": "Football Daily",
-          "link": "https://www.bbc.co.uk/sounds/play/p0pwc3dz?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-28",
-          "summary": "It\u2019s been a bleak midwinter. Matt Jones & Adam Clery join Rick & Lloyd for a closer look.",
-          "image": "https://ichef.bbci.co.uk/images/ic/240x135/p0pwc3fc.jpg"
-        },
-        {
-          "title": "Geronimo! Is Rulli good enough to replace Donnarumma for Man City?",
-          "link": "https://www.skysports.com/football/news/12040/13627816/geronimo-rulli-who-is-the-manchester-city-goalkeeper-set-to-replace-gianluigi-donnarumma-in-enzo-marescas-side",
-          "published": "2026-12-28",
-          "summary": "In the summer, Geronimo Rulli received a phone call from Manchester City that presented him with a major career decision: remain at Marseille as their first-choice goalkeeper or move to the Etihad Sta...",
-          "image": "https://e1.365dm.com/26/12/1920x1080/skysports-premier-league-manchester-city_7442469.jpg?20261227145828"
-        },
-        {
-          "title": "Why Gomez is the Premier League's most unusual player",
-          "link": "https://www.skysports.com/football/news/12040/13628030/diego-gomez-brightons-midfielder-turned-winger-is-the-premier-leagues-most-unique-player",
-          "published": "2026-12-28",
-          "summary": "Alvaro Arbeloa had warned his Fulham players to be wary of Brighton's diagonal passes out to Diego Gomez. \"We knew that they like to play long to the right side and try to win the second ball,\" he sai...",
-          "image": "https://e2.365dm.com/26/12/1920x1080/skysports-premier-league-brighton_7442970.jpg?20261228110206"
-        },
-        {
-          "title": "Disasi header earns Palace deserved draw against Arsenal",
-          "link": "https://www.bbc.co.uk/sport/football/videos/c3n0lwww9nkno?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-27",
-          "summary": "Arsenal are held to a frustrating draw by struggling Crystal Palace at Selhurst Park, meaning their advantage at the top of the Premier League is down to four points.",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5887/live/e9452180-0239-11f2-b462-6bbda1ac84cb.jpg"
-        },
-        {
-          "title": "Joao Pedro scores hat-trick as Chelsea win at Coventry",
-          "link": "https://www.bbc.co.uk/sport/football/videos/cm5y1777qqrpo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-27",
-          "summary": "Joao Pedro's hat-trick fires Chelsea to a deserved win at Coventry to close the gap on the Premier League's top four.",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b0f6/live/e3bacd00-020c-11f2-857b-116d6e26972c.jpg"
-        },
-        {
-          "title": "Should Arsenal's goal have been ruled out for handball?",
-          "link": "https://www.bbc.co.uk/sport/football/videos/cq233n1l1j0zo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-27",
-          "summary": "Match of the Day pundits Dion Dublin and Martin Keown dissect the controversy in the build up to Kai Havertz's goal for Arsenal at Crystal Palace.",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5915/live/712a8e40-0245-11f2-b462-6bbda1ac84cb.jpg"
-        },
-        {
-          "title": "How Rashford gave Man Utd something different in number nine role",
-          "link": "https://www.bbc.co.uk/sport/football/videos/cmn00ygz8y07o?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-27",
-          "summary": "Dion Dublin talks about how impressive Marcus Rashford was as he got his first goal back at Manchester United on Match of the Day.",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d679/live/e7d0e850-024a-11f2-b462-6bbda1ac84cb.jpg"
+          "summary": "BBC Sport highlights five things to look out for in the last English Football League action of 2026.",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7ec8/live/c7fa6ea0-02d3-11f2-b462-6bbda1ac84cb.png"
         }
       ],
       "highlights": [
@@ -123,25 +123,11 @@
       "name": "Championship",
       "articles": [
         {
-          "title": "World Darts Championship: Smith in action with Humphries, Van Veen to come LIVE!",
-          "link": "https://www.skysports.com/darts/live-blog/12040/13627284/world-darts-championship-live-latest-scores-highlights-as-luke-humphries-gary-anderson-archie-self-feature-at-alexandra-palace",
-          "published": "2026-12-28",
+          "title": "World Darts Championship LIVE! Bunting beats Barney after Chisnall, Crabtree win",
+          "link": "https://www.skysports.com/darts/live-blog/12040/13627295/world-darts-championship-live-latest-scores-highlights-with-michael-van-gerwen-beau-greaves-and-luke-littler-in-action-at-alexandra-palace",
+          "published": "2026-12-29",
           "summary": "",
-          "image": "https://e1.365dm.com/26/12/1920x1080/skysports-darts-pdc-world-championship_7442528.jpg?20261227161237"
-        },
-        {
-          "title": "How German TV reacted to Schindler's stunning nine-darter!",
-          "link": "https://www.skysports.com/watch/video/13628065/world-darts-championship-how-german-tv-reacted-to-martin-schindlers-stunning-nine-darter",
-          "published": "2026-12-28",
-          "summary": "Listen to how German TV channel Sport1 reacted to Martin Schindler's incredible nine-darter in his World Darts Championship third-round match against Krzysztof Ratajski. Pictures courtesy of Sport1.",
-          "image": "https://e2.365dm.com/26/12/1920x1080/skysports-martin-schindler_7443041.jpg?20261228130923"
-        },
-        {
-          "title": "Gilding ends Self's debut before Anderson delivers doubling masterclass",
-          "link": "https://www.skysports.com/darts/news/12040/13628042/world-darts-championship-archie-self-sees-debut-ended-by-andrew-gilding-as-gary-anderson-eases-into-last-16-at-alexandra-palace",
-          "published": "2026-12-28",
-          "summary": "Andrew Gilding ended teenager Archie Self&#8217;s impressive World Darts Championship debut, as Gary Anderson breezed into the fourth round at the Alexandra Palace.",
-          "image": "https://e1.365dm.com/26/12/1920x1080/skysports-andrew-gilding-archie-self_7443196.jpg?20261228160020"
+          "image": "https://e0.365dm.com/26/12/1920x1080/skysports-stephen-bunting-darts_7443766.jpg?20261229161051"
         }
       ],
       "highlights": [
@@ -196,24 +182,16 @@
   },
   "standout_moments": [
     {
-      "moment": "From the sublime to the ridiculous - the A to Z of Scottish football in 2026",
-      "link": "https://www.bbc.co.uk/sport/football/articles/cwd00z9jnz8lo?at_medium=RSS&at_campaign=rss"
-    },
-    {
       "moment": "Joao Pedro scores hat-trick as Chelsea win at Coventry",
       "link": "https://www.bbc.co.uk/sport/football/videos/cm5y1777qqrpo?at_medium=RSS&at_campaign=rss"
     },
     {
+      "moment": "From the sublime to the ridiculous - the A to Z of Scottish football in 2026",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cwd00z9jnz8lo?at_medium=RSS&at_campaign=rss"
+    },
+    {
       "moment": "'I hate myself today' - Glasner 'upset' at Man Utd goals",
       "link": "https://www.bbc.co.uk/sport/football/articles/cwx225xx1xljo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "moment": "'Absolute calamity' - where does Gruev rank in list of shocking own goals?",
-      "link": "https://www.bbc.co.uk/sport/football/articles/cmvggpk43q1vo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "moment": "How German TV reacted to Schindler's stunning nine-darter!",
-      "link": "https://www.skysports.com/watch/video/13628065/world-darts-championship-how-german-tv-reacted-to-martin-schindlers-stunning-nine-darter"
     }
   ]
 }
