@@ -1,30 +1,93 @@
 {
-  "generated_date": "2026-12-31",
-  "week_ending": "December 31, 2026",
+  "generated_date": "2027-01-01",
+  "week_ending": "January 01, 2027",
   "divisions": {
     "premier_league": {
       "name": "Premier League",
       "articles": [
         {
-          "title": "Transfer sagas and wonder kids - young players to watch in 2027",
-          "link": "https://www.bbc.co.uk/sport/football/articles/cm2l5d5kkywxo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-31",
-          "summary": "From wonder kids to transfer sagas, BBC Sport takes a look at the young players to keep an eye on in 2027.",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/238d/live/18d4e720-e43d-11f1-a094-5fdc692f3e33.png"
+          "title": "Eyeing top six & facing relegation at same time - the Premiership paradox",
+          "link": "https://www.bbc.co.uk/sport/football/articles/cmwyy7wlzd25o?at_medium=RSS&at_campaign=rss",
+          "published": "2027-01-01",
+          "summary": "New year, new hope and dreams, but the same enjoyably chaotic Scottish Premiership.",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/341d/live/b9138740-0603-11f2-9482-1fe8b740ebf2.jpg"
         },
         {
-          "title": "Mexico, Madrid and Macclesfield - BBC Sport's 2026 football highlights",
-          "link": "https://www.bbc.co.uk/sport/football/articles/ckreejrzrrnzo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-31",
-          "summary": "What a year of football 2026 has been. We have asked BBC pundits for their highlights of the past 12 months.",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2305/live/848ebaa0-0129-11f2-b23c-992667df8a33.png"
+          "title": "We discussed following legends - Maresca on Moyes chat",
+          "link": "https://www.bbc.co.uk/sport/football/articles/c6r77zny7jd7o?at_medium=RSS&at_campaign=rss",
+          "published": "2027-01-01",
+          "summary": "Manchester City manager Enzo Maresca says he spoke to Everton counterpart David Moyes about the challenge of succeeding a club legend , admitting it is \"very difficult to do better\" than predecessor P...",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/19b4/live/065c36b0-05db-11f2-8a05-a59d269f810f.jpg"
         },
         {
-          "title": "Maguire penalty award at Arsenal was incorrect - panel",
-          "link": "https://www.bbc.co.uk/sport/football/articles/cjlyyzd6nl5lo?at_medium=RSS&at_campaign=rss",
+          "title": "The surprise contenders in Europe's top leagues",
+          "link": "https://www.bbc.co.uk/sport/football/articles/cw200zp08yl3o?at_medium=RSS&at_campaign=rss",
+          "published": "2027-01-01",
+          "summary": "Lazio, Paris FC, Bayer Leverkusen and Sevilla are hunting titles or Champions League places, but some would say they are overperformers. Will they keep it going into 2027?",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/495c/live/2f60e130-051f-11f2-8926-5b8e201ee494.jpg"
+        },
+        {
+          "title": "Which striker is top priority? FPL gameweek 19 dilemmas",
+          "link": "https://www.bbc.co.uk/sport/football/articles/cknvv58z779mo?at_medium=RSS&at_campaign=rss",
+          "published": "2027-01-01",
+          "summary": "BBC Sport FPL expert Holly Shand looks at some of the biggest dilemmas facing Fantasy Premier League managers heading into gameweek 19.",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/43e6/live/6099e5c0-0539-11f2-b462-6bbda1ac84cb.png"
+        },
+        {
+          "title": "All done deals from January 2027",
+          "link": "https://www.bbc.co.uk/sport/football/articles/cwm225yv557eo?at_medium=RSS&at_campaign=rss",
+          "published": "2027-01-01",
+          "summary": "Check out the significant signings and departures in the Premier League, Scottish Premiership, EFL and Women's Super League.",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/aec0/live/fd14b290-e25e-11ef-a819-277e390a7a08.jpg"
+        },
+        {
+          "title": "Bengals clinch AFC North title as Chase dominates the Ravens",
+          "link": "https://www.skysports.com/nfl/news/12040/13629032/nfl-cincinnati-bengals-win-afc-north-as-jamarr-chase-and-joe-burrow-star-in-overtime-win-over-baltimore-ravens",
+          "published": "2027-01-01",
+          "summary": "The Cincinnati Bengals clinched the AFC North title on New Year's Eve with a thrilling 37-30 overtime victory over the Baltimore Ravens, in which Ja'Marr Chase claimed three of Joe Burrow's four touch...",
+          "image": "https://e1.365dm.com/27/01/1920x1080/skysports-jamarr-chase-cincinnati-bengals_7445513.jpg?20270101074750"
+        },
+        {
+          "title": "FNF Prediction: A slow burner but Leeds to go marching on?",
+          "link": "https://www.skysports.com/football/news/12040/13629103/premier-league-predictions-jones-knows-best-bets-leeds-vs-everton-live-on-friday-night-football",
+          "published": "2027-01-01",
+          "summary": "Our top tipster Lewis Jones, aka Jones Knows, provides his analysis and betting insight across the <a href=\"https://qrcode.skysports.com/PLmaindeeplink\">Premier League</a>.",
+          "image": "https://e1.365dm.com/26/12/1920x1080/skysports-premier-league-leeds_7439152.jpg?20261221100508"
+        },
+        {
+          "title": "'It's all kicking off!' Millwall and Wolves in FIERY clash after final whistle",
+          "link": "https://www.skysports.com/watch/video/13629089/wolves-pile-in-on-millwall-post-2-0-victory-its-all-kicking-off",
+          "published": "2027-01-01",
+          "summary": "Wolves and Millwall players get into an altercation after their Championship match.",
+          "image": "https://e1.365dm.com/27/01/1920x1080/skysports-football-millwall_7445646.jpg?20270101143335"
+        },
+        {
+          "title": "Servais double steers Millwall past Wolves",
+          "link": "https://www.skysports.com/football/millwall-vs-wolverhampton-wanderers/report/560791",
+          "published": "2027-01-01",
+          "summary": "Mathis Servais scored both goals as Millwall made it three wins in a row in the Sky Bet Championship by beating a spluttering Wolves 2-0 at The Den.",
+          "image": "https://e0.365dm.com/27/01/1920x1080/skysports-servais-millwall_7445613.jpg?20270101131605"
+        },
+        {
+          "title": "Servais double leads Millwall to a comfortable victory over Wolves",
+          "link": "https://www.skysports.com/watch/video/13629088/millwall-2-0-wolves-8211-championship-highlights",
+          "published": "2027-01-01",
+          "summary": "Highlights of the Sky Bet Championship match between Millwall and Wolves.",
+          "image": "https://e0.365dm.com/27/01/1920x1080/skysports-football-millwall_7445642.jpg?20270101142431"
+        },
+        {
+          "title": "Servais doubles Millwall's lead with his second in under 10 minutes!",
+          "link": "https://www.skysports.com/watch/video/13629077/servais-doubles-millwalls-advantage-with-easy-penalty",
+          "published": "2027-01-01",
+          "summary": "Mathis Servais makes it two for Millwall with an easy penalty in the Championship game against Wolves.",
+          "image": "https://e1.365dm.com/27/01/1920x1080/skysports-football-millwall_7445611.jpg?20270101125945"
+        },
+        {
+          "title": "The men's footballers who could be on the move in January",
+          "link": "https://www.bbc.co.uk/sport/football/articles/cmrllk63201no?at_medium=RSS&at_campaign=rss",
           "published": "2026-12-31",
-          "summary": "Manchester United should not have been awarded a penalty in their 3-2 defeat at Arsenal on 2 December, the Premier League's Key Match Incidents Panel rules.",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c51c/live/6bc40eb0-0437-11f2-867a-3f6d23f2a099.jpg"
+          "summary": "BBC Sport looks at some of the star men's footballers who could be on the move in the winter transfer window.",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a13c/live/cc1b1640-054b-11f2-83aa-1be806eb3ef7.png"
         },
         {
           "title": "Sutton's predictions v singer-songwriter & Spurs fan Nippa",
@@ -34,25 +97,11 @@
           "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b16b/live/44cdb5d0-03b6-11f2-857b-116d6e26972c.png"
         },
         {
-          "title": "Mackay brought belief back to Blackburn",
-          "link": "https://www.bbc.co.uk/sport/football/articles/c6gmm84yxd83o?at_medium=RSS&at_campaign=rss",
+          "title": "Everton to open talks with Espanyol striker Fernandez",
+          "link": "https://www.bbc.co.uk/sport/football/articles/ckm225d7mn31o?at_medium=RSS&at_campaign=rss",
           "published": "2026-12-31",
-          "summary": "BBC Radio Lancashire's Andy Bayes reflects on the life of ex-Blackburn Rovers manager Don Mackay, who has died aged 86.",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/df5c/live/f4ddccf0-0517-11f2-8c99-63d4bb1b0bbe.jpg"
-        },
-        {
-          "title": "Who has made Troy's Premier League team of the week?",
-          "link": "https://www.bbc.co.uk/sport/football/articles/cmq55wzx0vgyo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-31",
-          "summary": "After every round of Premier League matches this season, Troy Deeney gives us his team of the week. Do you agree with his choices?",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/929c/live/e78eb460-04a9-11f2-a004-aba7af5787ba.png"
-        },
-        {
-          "title": "Goalkeeper howler or referee being unclear - unpicking Dundee's bizarre red card",
-          "link": "https://www.bbc.co.uk/sport/football/articles/c8dxxnqx9d0xo?at_medium=RSS&at_campaign=rss",
-          "published": "2026-12-31",
-          "summary": "Dundee goalkeeper Owen Goodman was sent off in bizarre circumstances at Ibrox on Wednesday, but was he a victim of miscommunication?",
-          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8f06/live/37d01850-04ab-11f2-a639-f138f1fbb03c.jpg"
+          "summary": "Espanyol have granted Everton permission to speak with striker Roberto Fernandez about a transfer in January.",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0b8b/live/77556910-0552-11f2-83aa-1be806eb3ef7.jpg"
         },
         {
           "title": "Coventry can't afford defensive errors - Warnock",
@@ -60,55 +109,6 @@
           "published": "2026-12-31",
           "summary": "Match of the Day pundit Stephen Warnock highlights \"error after error\" in the Coventry City defence as Frank Lampard's side suffer a 3-1 home defeat to Brentford in the Premier League.",
           "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/baba/live/cdad0120-04ac-11f2-83aa-1be806eb3ef7.jpg"
-        },
-        {
-          "title": "Dev's Digest: Team of the Season race heats up",
-          "link": "https://www.skysports.com/football/news/12040/13628663/devs-digest-team-of-the-season-race-heats-up-qprs-amar-sanghrajka-joins-five-uk-based-players-in-declaring-interest-to-represent-india",
-          "published": "2026-12-31",
-          "summary": "The race to feature in the British South Asians in Football Team of the Season is heating up at the halfway stage of the campaign.",
-          "image": "https://e2.365dm.com/26/12/1920x1080/skysports-vimal-yoganathan_7445034.jpg?20261231120726"
-        },
-        {
-          "title": "'Not acceptable' - Carra critical of Liverpool despite comeback at Villa",
-          "link": "https://www.skysports.com/football/news/12040/13628842/liverpool-come-from-behind-to-win-at-aston-villa-but-jamie-carragher-still-concerned-about-andoni-iraolas-side",
-          "published": "2026-12-31",
-          "summary": "Jamie Carragher says he is still worried about Liverpool despite their <a href=\"https://www.skysports.com/football/aston-villa-vs-liverpool/report/559614\">5-2 comeback win at Aston Villa</a>.",
-          "image": "https://e1.365dm.com/26/12/1920x1080/skysports-liverpool-carragher_7444944.jpg?20261231084156"
-        },
-        {
-          "title": "Williams gets lucrative contract boost from first Pro Bowl selection",
-          "link": "https://www.skysports.com/nfl/news/12040/13628843/nfl-pro-bowl-chicago-bears-qb-caleb-williams-gets-lucrative-contract-boost-from-selection-as-10-san-francisco-49ers-picked",
-          "published": "2026-12-31",
-          "summary": "The San Francisco 49ers had a league-high 10 players picked for the Pro Bowl and Chicago quarterback Caleb Williams got a lucrative reward with his first selection as one of four Bears honoured on Wed...",
-          "image": "https://e2.365dm.com/26/12/1920x1080/skysports-caleb-williams-chicago_7444941.jpg?20261231083747"
-        },
-        {
-          "title": "'Beautiful!' - Stokes hits his first half-century in Big Bash",
-          "link": "https://www.skysports.com/watch/video/13628864/cricket-ben-stokes-hit-his-first-half-century-in-the-big-bash-league",
-          "published": "2026-12-31",
-          "summary": "Ben Stokes hit his first half-century in the BBL during the Adelaide Strikers match against the Melbourne Stars.",
-          "image": "https://e2.365dm.com/26/12/1920x1080/skysports-ben-stokes-cricket_7444983.jpg?20261231102442"
-        },
-        {
-          "title": "Confusion at Ibrox! Dundee goalkeeper dismissed after drop-ball incident!",
-          "link": "https://www.skysports.com/watch/video/13628796/rangers-vs-dundee-confusion-at-ibrox-dundee-goalkeeper-owen-goodman-dismissed-after-drop-ball-incident",
-          "published": "2026-12-31",
-          "summary": "Dundee's goalkeeper Owen Goodman was dismissed after this drop-ball incident in the game against Rangers.",
-          "image": "https://e2.365dm.com/26/12/1920x1080/skysports-football-dundee_7444845.jpg?20261230230734"
-        },
-        {
-          "title": "'He's part of my plans' - Arteta will not let Lewis-Skelly leave Arsenal",
-          "link": "https://www.skysports.com/football/news/12040/13628846/myles-lewis-skelly-arsenal-boss-mikel-arteta-will-not-let-england-midfielder-go-in-january-despite-lack-of-action",
-          "published": "2026-12-31",
-          "summary": "Mikel Arteta has defiantly said Myles Lewis-Skelly will not be sold despite leaving the England international out of his squad for a third consecutive match as Arsenal won 2-1 at Fulham.",
-          "image": "https://e0.365dm.com/26/08/1920x1080/skysports-myles-lewis-skelly_7320098.jpg?20260812215814"
-        },
-        {
-          "title": "Referee for Old Firm revealed as RefCam set for Premiership debut",
-          "link": "https://www.skysports.com/football/live-blog/12040/13176154/scottish-premiership-news-transfers-rumours-gossip-and-more",
-          "published": "2026-12-31",
-          "summary": "",
-          "image": "https://e2.365dm.com/26/12/1920x1080/skysports-robertson-don_7445044.jpg?20261231124356"
         }
       ],
       "highlights": [
@@ -122,6 +122,20 @@
     "championship": {
       "name": "Championship",
       "articles": [
+        {
+          "title": "Smith storms past Anderson to set up semi-final date with Joyce",
+          "link": "https://www.skysports.com/darts/news/12040/13629061/world-darts-championship-ross-smith-hammers-gary-anderson-as-ryan-joyce-defeats-alan-soutar-to-reach-semi-finals",
+          "published": "2027-01-01",
+          "summary": "Ross Smith stormed into his maiden World Championship semi-final with a dominant win over two-time world champion Gary Anderson on New Year's Day.",
+          "image": "https://e0.365dm.com/27/01/1920x1080/skysports-darts-ross-smith_7445722.jpg?20270101165914"
+        },
+        {
+          "title": "World Darts Championship: Get ready for a 'show' between Littler and Cross",
+          "link": "https://www.skysports.com/darts/live-blog/12040/13628868/world-darts-championship-live-luke-littler-luke-humphries-gary-anderson-in-quarter-final-action-at-alexandra-palace",
+          "published": "2027-01-01",
+          "summary": "",
+          "image": "https://e1.365dm.com/26/12/1920x1080/skysports-luke-littler-rob-cross_7444871.jpg?20261230235713"
+        },
         {
           "title": "Farke signs new Leeds deal until 2029",
           "link": "https://www.bbc.co.uk/sport/football/articles/cw244qg6n9d2o?at_medium=RSS&at_campaign=rss",
@@ -142,20 +156,6 @@
           "published": "2026-12-31",
           "summary": "Leeds manager Daniel Farke has signed a new deal with the club until the summer of 2029.",
           "image": "https://e1.365dm.com/26/12/1920x1080/skysports-daniel-farke-leeds_7445090.jpg?20261231133336"
-        },
-        {
-          "title": "Why wide-open draw will create surprise World Championship finalist",
-          "link": "https://www.skysports.com/darts/news/12040/13628631/world-darts-championship-gary-anderson-ross-smith-alan-soutar-and-ryan-joyce-vying-for-place-in-the-final",
-          "published": "2026-12-31",
-          "summary": "While Luke Littler and Luke Humphries remain on course to meet in the semi-finals of the World Darts Championship, the other half of the draw has been turned on its head.",
-          "image": "https://e1.365dm.com/26/12/1920x1080/skysports-world-darts-championship_7444997.jpg?20261231104536"
-        },
-        {
-          "title": "Littler expecting 'absolute best' from Cross in quarter-final clash",
-          "link": "https://www.skysports.com/darts/news/12040/13628632/luke-littler-expecting-absolute-best-from-rob-cross-in-world-darts-championship-quarter-final-match",
-          "published": "2026-12-31",
-          "summary": "Luke Littler says he is expecting \"the absolute best\" from Rob Cross in their quarter-final showdown at the World Darts Championship.",
-          "image": "https://e1.365dm.com/26/12/1920x1080/skysports-luke-littler-rob-cross_7444871.jpg?20261230235713"
         },
         {
           "title": "Quiz: How well do you remember the Championship in 2026?",
@@ -194,7 +194,15 @@
     },
     "league_two": {
       "name": "League Two",
-      "articles": [],
+      "articles": [
+        {
+          "title": "Black football pioneer Stacey dies aged 82",
+          "link": "https://www.bbc.co.uk/sport/football/articles/c9144x2p6jllo?at_medium=RSS&at_campaign=rss",
+          "published": "2026-12-31",
+          "summary": "Steve Stacey, became the first footballer of African-American heritage to play in the English football league, when he appeared for Wrexham in 1966.",
+          "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3a5e/live/1f6473f0-0556-11f2-b5a2-f7416d5255fa.jpg"
+        }
+      ],
       "highlights": [
         {
           "title": "League Two highlights this week - Week Highlights",
@@ -221,20 +229,12 @@
       "link": "https://www.bbc.co.uk/sport/football/videos/cq999pnzr3r7o?at_medium=RSS&at_campaign=rss"
     },
     {
-      "moment": "Nottingham Forest fight back to snatch draw against Newcastle",
-      "link": "https://www.bbc.co.uk/sport/football/videos/cqdj1770xlyeo?at_medium=RSS&at_campaign=rss"
-    },
-    {
       "moment": "Five-star Leeds thrash Hull to move into top four",
       "link": "https://www.bbc.co.uk/sport/football/videos/ck879wwwl4gpo?at_medium=RSS&at_campaign=rss"
     },
     {
       "moment": "Quiz: How well do you remember the Championship in 2026?",
       "link": "https://www.bbc.co.uk/sport/football/articles/cq39ggx7rd22o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "moment": "'Not acceptable' - Carra critical of Liverpool despite comeback at Villa",
-      "link": "https://www.skysports.com/football/news/12040/13628842/liverpool-come-from-behind-to-win-at-aston-villa-but-jamie-carragher-still-concerned-about-andoni-iraolas-side"
     }
   ]
 }
